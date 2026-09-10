@@ -231,50 +231,6 @@
       "priceDelta": 3500
     }
   ],
-  "bmw-i4": [
-    {
-      "name": "Alpine White",
-      "hex": "#f2f2ef",
-      "priceDelta": 0
-    },
-    {
-      "name": "Black Sapphire",
-      "hex": "#191a1d",
-      "priceDelta": 5500
-    },
-    {
-      "name": "Portimao Blue",
-      "hex": "#1c3a6b",
-      "priceDelta": 7000
-    },
-    {
-      "name": "Frozen Grey",
-      "hex": "#87888a",
-      "priceDelta": 8000
-    }
-  ],
-  "byd-atto3": [
-    {
-      "name": "Ski White",
-      "hex": "#f1f2ee",
-      "priceDelta": 0
-    },
-    {
-      "name": "Parkour Grey",
-      "hex": "#77787b",
-      "priceDelta": 3500
-    },
-    {
-      "name": "Surf Blue",
-      "hex": "#233c5c",
-      "priceDelta": 5000
-    },
-    {
-      "name": "Boulder Grey",
-      "hex": "#57585b",
-      "priceDelta": 3500
-    }
-  ],
   "honda-eny1": [
     {
       "name": "Crystal Black Pearl",
@@ -1333,6 +1289,413 @@
       "name": "Ascaribl\u00e5 Metallak",
       "hex": "#1f3a5f",
       "priceDelta": 21430
+    }
+  ],
+  "bmw-i4": [
+    {
+      "name": "Alpine White",
+      "hex": "#F7F7F2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#14161A",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Mineral White Metallic",
+      "hex": "#E9E9E4",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Skyscraper Grey Metallic",
+      "hex": "#75787B",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Frozen Portimao Blue (BMW Individual)",
+      "hex": "#35586B",
+      "priceDelta": 29900
+    }
+  ],
+  "bmw-ix1": [
+    {
+      "name": "Alpine White",
+      "hex": "#F7F7F2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#14161A",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Cape York Green Metallic",
+      "hex": "#4C5A45",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Skyscraper Grey Metallic",
+      "hex": "#75787B",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Storm Bay Metallic",
+      "hex": "#3C5A68",
+      "priceDelta": 9700
+    }
+  ],
+  "bmw-ix2": [
+    {
+      "name": "Alpine White",
+      "hex": "#F7F7F2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#14161A",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Mineral White Metallic",
+      "hex": "#E9E9E4",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Skyscraper Grey Metallic",
+      "hex": "#75787B",
+      "priceDelta": 9700
+    },
+    {
+      "name": "San Remo Green Metallic",
+      "hex": "#1B4332",
+      "priceDelta": 9700
+    }
+  ],
+  "bmw-ix3": [
+    {
+      "name": "Alpine White",
+      "hex": "#F7F7F2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#14161A",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Mineral White Metallic",
+      "hex": "#E9E9E4",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Skyscraper Grey Metallic",
+      "hex": "#75787B",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Frozen Pure Grey (BMW Individual)",
+      "hex": "#9C9C94",
+      "priceDelta": 29900
+    }
+  ],
+  "bmw-i5": [
+    {
+      "name": "Alpine White",
+      "hex": "#F7F7F2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#14161A",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Mineral White Metallic",
+      "hex": "#E9E9E4",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Storm Bay Metallic",
+      "hex": "#3C5A68",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Frozen Pure Grey (BMW Individual)",
+      "hex": "#9C9C94",
+      "priceDelta": 29900
+    }
+  ],
+  "bmw-i7": [
+    {
+      "name": "Alpine White",
+      "hex": "#F7F7F2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#14161A",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Mineral White Metallic",
+      "hex": "#E9E9E4",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Frozen Portimao Blue (BMW Individual)",
+      "hex": "#35586B",
+      "priceDelta": 29900
+    },
+    {
+      "name": "Aventurine Red Metallic (BMW Individual)",
+      "hex": "#5A1F26",
+      "priceDelta": 32900
+    }
+  ],
+  "bmw-ix": [
+    {
+      "name": "Alpine White",
+      "hex": "#F7F7F2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#14161A",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Storm Bay Metallic",
+      "hex": "#3C5A68",
+      "priceDelta": 9700
+    },
+    {
+      "name": "Sparkling Copper Grey (BMW Individual)",
+      "hex": "#6B5A4E",
+      "priceDelta": 29900
+    },
+    {
+      "name": "Frozen Pure Grey (BMW Individual)",
+      "hex": "#9C9C94",
+      "priceDelta": 29900
+    }
+  ],
+  "bmw-i3": [
+    {
+      "name": "Alpine White",
+      "hex": "#F7F7F2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Black Sapphire Metallic",
+      "hex": "#14161A",
+      "priceDelta": 0
+    },
+    {
+      "name": "Mineral White Metallic",
+      "hex": "#E9E9E4",
+      "priceDelta": 0
+    },
+    {
+      "name": "Skyscraper Grey Metallic",
+      "hex": "#75787B",
+      "priceDelta": 0
+    },
+    {
+      "name": "Frozen Portimao Blue (BMW Individual)",
+      "hex": "#35586B",
+      "priceDelta": 15000
+    }
+  ],
+  "byd-atto3": [
+    {
+      "name": "Ski White",
+      "hex": "#F2F1EC",
+      "priceDelta": 0
+    },
+    {
+      "name": "Surf Blue",
+      "hex": "#2B4C6F",
+      "priceDelta": 4995
+    },
+    {
+      "name": "Boulder Grey",
+      "hex": "#6B6E70",
+      "priceDelta": 4995
+    },
+    {
+      "name": "Cosmos Black",
+      "hex": "#14151A",
+      "priceDelta": 4995
+    },
+    {
+      "name": "Parkour Red",
+      "hex": "#9E1B24",
+      "priceDelta": 7995
+    }
+  ],
+  "byd-dolphin-surf": [
+    {
+      "name": "Ski White",
+      "hex": "#F2F1EC",
+      "priceDelta": 0
+    },
+    {
+      "name": "Surf Blue",
+      "hex": "#2B4C6F",
+      "priceDelta": 3995
+    },
+    {
+      "name": "Boulder Grey",
+      "hex": "#6B6E70",
+      "priceDelta": 3995
+    },
+    {
+      "name": "Cosmos Black",
+      "hex": "#14151A",
+      "priceDelta": 3995
+    }
+  ],
+  "byd-dolphin": [
+    {
+      "name": "Ski White",
+      "hex": "#F2F1EC",
+      "priceDelta": 0
+    },
+    {
+      "name": "Atlantis Grey",
+      "hex": "#6B6E70",
+      "priceDelta": 4995
+    },
+    {
+      "name": "Surf Blue",
+      "hex": "#2B4C6F",
+      "priceDelta": 4995
+    },
+    {
+      "name": "Coral Pink",
+      "hex": "#E8A6A0",
+      "priceDelta": 6995
+    },
+    {
+      "name": "Cosmos Black",
+      "hex": "#14151A",
+      "priceDelta": 4995
+    }
+  ],
+  "byd-atto2": [
+    {
+      "name": "Ski White",
+      "hex": "#F2F1EC",
+      "priceDelta": 0
+    },
+    {
+      "name": "Surf Blue",
+      "hex": "#2B4C6F",
+      "priceDelta": 4995
+    },
+    {
+      "name": "Boulder Grey",
+      "hex": "#6B6E70",
+      "priceDelta": 4995
+    },
+    {
+      "name": "Cosmos Black",
+      "hex": "#14151A",
+      "priceDelta": 4995
+    },
+    {
+      "name": "Parkour Red",
+      "hex": "#9E1B24",
+      "priceDelta": 6995
+    }
+  ],
+  "byd-seal-u": [
+    {
+      "name": "Aurora White",
+      "hex": "#F2F1EC",
+      "priceDelta": 0
+    },
+    {
+      "name": "Atlantis Grey",
+      "hex": "#6B6E70",
+      "priceDelta": 5995
+    },
+    {
+      "name": "Arctic Blue",
+      "hex": "#4A7FA5",
+      "priceDelta": 5995
+    },
+    {
+      "name": "Cosmos Black",
+      "hex": "#14151A",
+      "priceDelta": 5995
+    }
+  ],
+  "byd-seal": [
+    {
+      "name": "Aurora White",
+      "hex": "#F2F1EC",
+      "priceDelta": 0
+    },
+    {
+      "name": "Atlantis Grey",
+      "hex": "#6B6E70",
+      "priceDelta": 6995
+    },
+    {
+      "name": "Arctic Blue",
+      "hex": "#4A7FA5",
+      "priceDelta": 6995
+    },
+    {
+      "name": "Cosmos Black",
+      "hex": "#14151A",
+      "priceDelta": 6995
+    }
+  ],
+  "byd-sealion7": [
+    {
+      "name": "Aurora White",
+      "hex": "#F2F1EC",
+      "priceDelta": 0
+    },
+    {
+      "name": "Atlantis Grey",
+      "hex": "#6B6E70",
+      "priceDelta": 6995
+    },
+    {
+      "name": "Arctic Blue",
+      "hex": "#4A7FA5",
+      "priceDelta": 6995
+    },
+    {
+      "name": "Cosmos Black",
+      "hex": "#14151A",
+      "priceDelta": 6995
+    }
+  ],
+  "byd-tang": [
+    {
+      "name": "Aurora White",
+      "hex": "#F2F1EC",
+      "priceDelta": 0
+    },
+    {
+      "name": "Cosmos Black",
+      "hex": "#14151A",
+      "priceDelta": 7995
+    },
+    {
+      "name": "Atlantis Grey",
+      "hex": "#6B6E70",
+      "priceDelta": 7995
+    },
+    {
+      "name": "Arctic Blue",
+      "hex": "#4A7FA5",
+      "priceDelta": 7995
     }
   ]
 }

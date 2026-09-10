@@ -87,22 +87,6 @@
     "freeServiceYears": 0,
     "note": "Fiat's combined 5-year/150,000 km warranty (2-year factory + automatic 3-year Extended Warranty Premium) applies to cars sold from October 2025 onward. Battery warranty is tiered: 8 years/100,000 km on the smaller ~24 kWh pack, 8 years/160,000 km on the larger ~42 kWh pack; figure shown reflects the larger-battery trim."
   },
-  "bmw-i4": {
-    "vehicleWarrantyYears": 2,
-    "vehicleWarrantyKm": 0,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 160000,
-    "freeServiceYears": 0,
-    "note": "2-year unlimited-mileage EU statutory minimum; km value of 0 denotes unlimited mileage."
-  },
-  "byd-atto3": {
-    "vehicleWarrantyYears": 6,
-    "vehicleWarrantyKm": 150000,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 200000,
-    "freeServiceYears": 0,
-    "note": "Updated 2026-08 for the Atto 3 EVO facelift, which replaced the outgoing Atto 3 in Denmark: battery warranty km limit raised to 200,000km on BYD Denmark's official pricing page. BYD has separately announced a global extension to 250,000km (effective January 2026, applied retroactively to existing owners), but bydauto.dk had not yet reflected that figure as of this pass \u2014 worth reconfirming before treating 250,000km as the Danish figure."
-  },
   "honda-eny1": {
     "vehicleWarrantyYears": 3,
     "vehicleWarrantyKm": 100000,
@@ -382,5 +366,133 @@
     "batteryWarrantyKm": 160000,
     "freeServiceYears": 0,
     "note": "Same brand-wide Audi Danmark terms as other current e-tron models: 5-year/150,000 km blended vehicle warranty (2-year statutory + 3-year Audi Danmark extension) with the high-voltage battery covered separately for 8 years/160,000 km at a minimum 70% capacity guarantee. No free servicing included as standard."
+  },
+  "bmw-i4": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "5-year/200,000 km vehicle warranty applies to EVs delivered from 1 July 2026 onward (up from 2 years/unlimited km); high-voltage battery is separately covered 8 years/160,000 km with a minimum 70% capacity guarantee; scheduled service is a paid 'BMW Service Inclusive' package, not bundled free."
+  },
+  "bmw-ix1": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "5-year/200,000 km vehicle warranty applies to EVs delivered from 1 July 2026 onward; battery covered 8 years/160,000 km with a 70% capacity floor; service package sold separately."
+  },
+  "bmw-ix2": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "5-year/200,000 km vehicle warranty applies to EVs delivered from 1 July 2026 onward; battery covered 8 years/160,000 km with a 70% capacity floor; service package sold separately."
+  },
+  "bmw-ix3": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "First 'Neue Klasse' model; delivered under BMW's new 5-year/200,000 km EV vehicle warranty. Battery covered 8 years/160,000 km with a 70% capacity floor. The cheaper iX3 40 trim can be ordered now for autumn 2026 delivery alongside the already-shipping iX3 50 xDrive."
+  },
+  "bmw-i5": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "5-year/200,000 km vehicle warranty applies to EVs delivered from 1 July 2026 onward; battery covered 8 years/160,000 km with a 70% capacity floor; also sold as i5 Touring from 559,900 kr on the same warranty terms."
+  },
+  "bmw-i7": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "5-year/200,000 km vehicle warranty applies to EVs delivered from 1 July 2026 onward; battery covered 8 years/160,000 km with a 70% capacity floor; the i7 M70 xDrive tops the range at roughly 1,929,900 kr."
+  },
+  "bmw-ix": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "5-year/200,000 km vehicle warranty applies to EVs delivered from 1 July 2026 onward (cars delivered under the old policy only got 2 years/unlimited km, a point of complaint among earlier owners); battery covered 8 years/160,000 km with a 70% capacity floor. For MY2026 the xDrive60 replaced xDrive50 as the entry trim and M70 replaced M60 at the top."
+  },
+  "bmw-i3": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Second Neue Klasse model; covered by BMW's 5-year/200,000 km EV vehicle warranty and 8-year/160,000 km battery warranty (70% capacity floor). Only the fully-loaded i3 50 xDrive First Edition (M Sport + Innovation package standard) is orderable at launch; a cheaper standard trim is expected later. This is the new Neue Klasse sedan, unrelated to the 2013-2022 i3 city hatchback."
+  },
+  "byd-atto3": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 250000,
+    "freeServiceYears": 0,
+    "note": "Battery warranty guarantees minimum 70% state-of-health through 8yr/250,000km (extended from 200,000km in Dec 2025, retroactive to earlier buyers); no free servicing included and a paid service every 2 years/30,000km is required to keep the warranty valid."
+  },
+  "byd-dolphin-surf": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 250000,
+    "freeServiceYears": 0,
+    "note": "Battery warranty guarantees minimum 70% state-of-health through 8yr/250,000km; no free servicing included and a paid service every 2 years/30,000km is required to keep the warranty valid."
+  },
+  "byd-dolphin": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 250000,
+    "freeServiceYears": 0,
+    "note": "Battery warranty guarantees minimum 70% state-of-health through 8yr/250,000km; no free servicing included and a paid service every 2 years/30,000km is required to keep the warranty valid."
+  },
+  "byd-atto2": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 250000,
+    "freeServiceYears": 0,
+    "note": "Battery warranty guarantees minimum 70% state-of-health through 8yr/250,000km; no free servicing included and a paid service every 2 years/30,000km is required to keep the warranty valid."
+  },
+  "byd-seal-u": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 250000,
+    "freeServiceYears": 0,
+    "note": "Battery warranty guarantees minimum 70% state-of-health through 8yr/250,000km; no free servicing included and a paid service every 2 years/30,000km is required to keep the warranty valid."
+  },
+  "byd-seal": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 250000,
+    "freeServiceYears": 0,
+    "note": "Battery warranty guarantees minimum 70% state-of-health through 8yr/250,000km; no free servicing included and a paid service every 2 years/30,000km is required to keep the warranty valid."
+  },
+  "byd-sealion7": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 250000,
+    "freeServiceYears": 0,
+    "note": "Battery warranty guarantees minimum 70% state-of-health through 8yr/250,000km; no free servicing included and a paid service every 2 years/30,000km is required to keep the warranty valid."
+  },
+  "byd-tang": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 250000,
+    "freeServiceYears": 0,
+    "note": "Battery warranty guarantees minimum 70% state-of-health through 8yr/250,000km; no free servicing included and a paid service every 2 years/30,000km is required to keep the warranty valid."
   }
 }

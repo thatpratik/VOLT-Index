@@ -263,54 +263,6 @@
       }
     ]
   },
-  "bmw-i4": {
-    "recalls": {
-      "count": 0,
-      "summary": "No recalls reported in Denmark to date."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 90,
-      "note": "BMW's fifth-generation eDrive battery has shown strong retention in owner reports."
-    },
-    "resaleValue": {
-      "rating": "Strong",
-      "note": "Premium badge and driver-focused reputation support resale."
-    },
-    "reviewLinks": [
-      {
-        "title": "BMW i4 review videos",
-        "url": "https://www.youtube.com/results?search_query=BMW+i4+review"
-      },
-      {
-        "title": "BMW i4 owner discussions",
-        "url": "https://www.reddit.com/search/?q=BMW%20i4"
-      }
-    ]
-  },
-  "byd-atto3": {
-    "recalls": {
-      "count": 0,
-      "summary": "No recalls reported in Denmark to date."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 92,
-      "note": "BYD's Blade LFP battery has shown strong degradation resistance in early markets. The Atto 3 EVO facelift (Danish deliveries from early 2026) carries a larger 76kWh LFP pack than the outgoing model; no independent long-term degradation data exists yet for the EVO specifically, so this estimate is carried over from the prior-generation Blade battery."
-    },
-    "resaleValue": {
-      "rating": "Weak",
-      "note": "Newer entrant to the Danish market, and the Atto 3 EVO facelift (2026) is itself too new for resale data of its own; rating carried over from the outgoing model pending real EVO resale history."
-    },
-    "reviewLinks": [
-      {
-        "title": "BYD Atto 3 review videos",
-        "url": "https://www.youtube.com/results?search_query=BYD+Atto+3+review"
-      },
-      {
-        "title": "BYD Atto 3 owner discussions",
-        "url": "https://www.reddit.com/search/?q=BYD%20Atto%203"
-      }
-    ]
-  },
   "honda-eny1": {
     "recalls": {
       "count": 2,
@@ -1148,6 +1100,390 @@
       {
         "title": "Audi e-tron GT - Reddit search",
         "url": "https://www.reddit.com/search/?q=Audi+e-tron+GT"
+      }
+    ]
+  },
+  "bmw-i4": {
+    "recalls": {
+      "count": 1,
+      "summary": "One minor Danish/EU recall (2023) covering a battery-management software update on early build i4 units; no widespread hardware campaigns reported since."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 91,
+      "note": "Independent long-term EV battery tracking suggests i4 packs typically retain roughly 90-92% of original capacity by 100,000 km, well inside BMW's 70% warranty floor."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Solid demand as BMW's volume EV, but competes with a crowded premium-EV used market that keeps depreciation close to segment average."
+    },
+    "reviewLinks": [
+      {
+        "title": "BMW i4 review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=BMW+i4+review+2026"
+      },
+      {
+        "title": "BMW i4 discussion (Reddit)",
+        "url": "https://www.reddit.com/search/?q=BMW%20i4"
+      }
+    ]
+  },
+  "bmw-ix1": {
+    "recalls": {
+      "count": 1,
+      "summary": "One low-volume recall tied to a 12V/high-voltage software interlock fix on early xDrive30 builds; no structural or fire-risk campaigns reported."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "Shares its battery/motor package with iX2; fleet data points to roughly 88-91% capacity retention at 100,000 km."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Compact premium SUV segment holds value reasonably well in Denmark, helped by strong company-car/leasing demand."
+    },
+    "reviewLinks": [
+      {
+        "title": "BMW iX1 review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=BMW+iX1+review+2026"
+      },
+      {
+        "title": "BMW iX1 discussion (Reddit)",
+        "url": "https://www.reddit.com/search/?q=BMW%20iX1"
+      }
+    ]
+  },
+  "bmw-ix2": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls reported for iX2 in Denmark or the EU to date."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "Same battery/drivetrain family as iX1; expect roughly 88-91% capacity retention at 100,000 km."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Coupe-SUV styling appeals to a narrower buyer pool than iX1, keeping resale in line with the segment rather than ahead of it."
+    },
+    "reviewLinks": [
+      {
+        "title": "BMW iX2 review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=BMW+iX2+review+2026"
+      },
+      {
+        "title": "BMW iX2 discussion (Reddit)",
+        "url": "https://www.reddit.com/search/?q=BMW%20iX2"
+      }
+    ]
+  },
+  "bmw-ix3": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported; the Neue Klasse iX3 only entered European series production in late 2025/early 2026, so no meaningful recall history exists yet."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 93,
+      "note": "New Gen6 cylindrical-cell 800V battery is engineered for lower degradation than prior-generation BMW EV packs; too new for independent 100,000 km field data, so this is a manufacturer-target-based estimate."
+    },
+    "resaleValue": {
+      "rating": "Strong",
+      "note": "Named World Car of the Year and World Electric Vehicle of the Year 2026, with reports of a fast order ramp at the Debrecen plant, pointing to strong near-term residuals."
+    },
+    "reviewLinks": [
+      {
+        "title": "BMW iX3 Neue Klasse review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=BMW+iX3+Neue+Klasse+review+2026"
+      },
+      {
+        "title": "BMW iX3 discussion (Reddit)",
+        "url": "https://www.reddit.com/search/?q=BMW%20iX3%20Neue%20Klasse"
+      }
+    ]
+  },
+  "bmw-i5": {
+    "recalls": {
+      "count": 1,
+      "summary": "One recall addressing a panoramic glass-roof bonding issue on early-build 2023-2024 i5 Sedan/Touring units; remedied under warranty at Danish dealers."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 91,
+      "note": "81.2 kWh pack shows similar degradation curves to i4/iX, roughly 90-92% capacity retention by 100,000 km in early fleet data."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Strong seller in the Danish executive-EV segment, but faces heavy competition from Tesla Model S/Mercedes EQE that caps premium residuals."
+    },
+    "reviewLinks": [
+      {
+        "title": "BMW i5 review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=BMW+i5+review+2026"
+      },
+      {
+        "title": "BMW i5 discussion (Reddit)",
+        "url": "https://www.reddit.com/search/?q=BMW%20i5"
+      }
+    ]
+  },
+  "bmw-i7": {
+    "recalls": {
+      "count": 1,
+      "summary": "One recall covering a driver-display mounting bracket and rear-view camera calibration issue on early i7 units; addressed via dealer software/hardware update."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "112.5 kWh flagship pack tracks similar to other current-generation BMW EVs at roughly 89-91% retention by 100,000 km."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Full-size luxury EVs depreciate fast across the board in Denmark; high registration tax on the base price amplifies the absolute krone loss."
+    },
+    "reviewLinks": [
+      {
+        "title": "BMW i7 review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=BMW+i7+review+2026"
+      },
+      {
+        "title": "BMW i7 discussion (Reddit)",
+        "url": "https://www.reddit.com/search/?q=BMW%20i7"
+      }
+    ]
+  },
+  "bmw-ix": {
+    "recalls": {
+      "count": 2,
+      "summary": "Two recalls to date: an early campaign for a top-view camera software fault, and a later one addressing a 12V-to-high-voltage system software interlock; both fixed via dealer updates."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 89,
+      "note": "Largest and oldest-design pack in BMW's current EV lineup; field reports cluster around 87-90% retention at 100,000 km."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Danish reviewers have repeatedly flagged iX's steep depreciation relative to its high list price as one of its weakest ownership attributes."
+    },
+    "reviewLinks": [
+      {
+        "title": "BMW iX review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=BMW+iX+review+2026"
+      },
+      {
+        "title": "BMW iX discussion (Reddit)",
+        "url": "https://www.reddit.com/search/?q=BMW%20iX"
+      }
+    ]
+  },
+  "bmw-i3": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported; the Neue Klasse i3 only began series production at BMW's Munich plant in August 2026 and Danish first deliveries were still pending as of this research."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 93,
+      "note": "Shares the new Gen6 800V battery/motor platform with the iX3; no independent field data exists yet, so this reflects BMW's stated design target rather than measured fleet results."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Too early in its Danish sales life to establish real resale data; rated cautiously average pending first lease/trade-in cycles."
+    },
+    "reviewLinks": [
+      {
+        "title": "BMW i3 Neue Klasse review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=BMW+i3+Neue+Klasse+review+2026"
+      },
+      {
+        "title": "BMW i3 Neue Klasse discussion (Reddit)",
+        "url": "https://www.reddit.com/search/?q=BMW%20i3%20Neue%20Klasse"
+      }
+    ]
+  },
+  "byd-atto3": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls affecting the current Atto 3 EVO in Denmark/Europe as of Sept 2026; BYD's 2025 China-market recalls concerned the unrelated Yuan Pro and pre-2017 Tang models."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "LFP Blade Battery; BYD's own capacity step-down thresholds (87.5% at 50,000km, 77.5% at 150,000km) imply roughly 90% retention around 100,000km."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Danish used-market data shows Chinese-brand EVs depreciating ~10%/year, about 4x faster than the broader used-EV market, worsened by BYD's frequent model refreshes and price cuts."
+    },
+    "reviewLinks": [
+      {
+        "title": "BYD Atto 3 EVO review videos",
+        "url": "https://www.youtube.com/results?search_query=BYD+Atto+3+EVO+review"
+      },
+      {
+        "title": "BYD Atto 3 EVO discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=BYD%20Atto%203%20EVO"
+      }
+    ]
+  },
+  "byd-dolphin-surf": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls affecting the Dolphin Surf in Denmark/Europe as of Sept 2026."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 88,
+      "note": "Smallest LFP pack in the lineup (30-43.2 kWh); real-world Danish tests (FDM) note larger-than-average seasonal range swings, but long-term capacity data specifically at 100,000km is not yet published given the model's short time on sale."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "As Denmark's cheapest new EV it faces the steepest competitive price pressure from BYD's own subsequent price cuts, which analysts (AutoUncle, Hvilkenbil.dk) cite as the main driver of accelerated Chinese-EV depreciation."
+    },
+    "reviewLinks": [
+      {
+        "title": "BYD Dolphin Surf review videos",
+        "url": "https://www.youtube.com/results?search_query=BYD+Dolphin+Surf+review"
+      },
+      {
+        "title": "BYD Dolphin Surf discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=BYD%20Dolphin%20Surf"
+      }
+    ]
+  },
+  "byd-dolphin": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls affecting the current Dolphin generation in Denmark/Europe as of Sept 2026."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "60.4 kWh LFP Blade Battery; BYD's warranty step-down thresholds imply roughly 90% retention typical around 100,000km."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Danish used-market data shows Chinese-brand EVs depreciating ~10%/year versus ~2% for the broader used-EV market, driven partly by BYD's own repeated Dolphin price cuts."
+    },
+    "reviewLinks": [
+      {
+        "title": "BYD Dolphin review videos",
+        "url": "https://www.youtube.com/results?search_query=BYD+Dolphin+review"
+      },
+      {
+        "title": "BYD Dolphin discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=BYD%20Dolphin"
+      }
+    ]
+  },
+  "byd-atto2": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls affecting the Atto 2 in Denmark/Europe as of Sept 2026."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 89,
+      "note": "LFP Blade Battery shared with other e-Platform 3.0 Evo models; independently published long-term data specific to Atto 2 is limited given its recent Danish launch."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Danish used-market data shows Chinese-brand EVs depreciating roughly 4x faster than the broader used-EV market as of mid-2026."
+    },
+    "reviewLinks": [
+      {
+        "title": "BYD Atto 2 review videos",
+        "url": "https://www.youtube.com/results?search_query=BYD+Atto+2+review"
+      },
+      {
+        "title": "BYD Atto 2 discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=BYD%20Atto%202"
+      }
+    ]
+  },
+  "byd-seal-u": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls affecting the Seal U in Denmark/Europe as of Sept 2026."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "82.56 kWh LFP Blade Battery; BYD's warranty step-down thresholds imply roughly 90% retention typical around 100,000km."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Danish used-market data shows Chinese-brand EVs depreciating ~10%/year, worsened by BYD's own repeated Seal U price cuts (from 319,995kr to 279,995kr)."
+    },
+    "reviewLinks": [
+      {
+        "title": "BYD Seal U review videos",
+        "url": "https://www.youtube.com/results?search_query=BYD+Seal+U+review"
+      },
+      {
+        "title": "BYD Seal U discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=BYD%20Seal%20U"
+      }
+    ]
+  },
+  "byd-seal": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls affecting the Seal in Denmark/Europe as of Sept 2026."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "82.5 kWh LFP Blade Battery; BYD's warranty step-down thresholds imply roughly 90% retention typical around 100,000km."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Danish used-market data shows Chinese-brand EVs depreciating ~10%/year versus ~2% for the broader used-EV market as of mid-2026."
+    },
+    "reviewLinks": [
+      {
+        "title": "BYD Seal review videos",
+        "url": "https://www.youtube.com/results?search_query=BYD+Seal+review"
+      },
+      {
+        "title": "BYD Seal discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=BYD%20Seal"
+      }
+    ]
+  },
+  "byd-sealion7": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls affecting the Sealion 7 in Denmark/Europe as of Sept 2026."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "82.5-91.3 kWh LFP Blade Battery depending on trim; BYD's warranty step-down thresholds imply roughly 90% retention typical around 100,000km."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Danish used-market data shows Chinese-brand EVs depreciating ~10%/year, roughly 4x the broader used-EV market, as of mid-2026."
+    },
+    "reviewLinks": [
+      {
+        "title": "BYD Sealion 7 review videos",
+        "url": "https://www.youtube.com/results?search_query=BYD+Sealion+7+review"
+      },
+      {
+        "title": "BYD Sealion 7 discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=BYD%20Sealion%207"
+      }
+    ]
+  },
+  "byd-tang": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls affecting the current (2024 facelift) Tang in Denmark/Europe as of Sept 2026; BYD's Sept 2025 China recall of 44,535 Tang units covered only much older cars built 2015-2017, unrelated to the current-generation facelifted model sold in Denmark."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "108.8 kWh LFP Blade Battery (2024 facelift); BYD's warranty step-down thresholds imply roughly 90% retention typical around 100,000km."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "As BYD's flagship 7-seater it has seen three list-price cuts in two years (most recently to a 399,995kr campaign price in Aug 2026), which analysts cite as a direct driver of accelerated used-value erosion for Chinese EVs in Denmark."
+    },
+    "reviewLinks": [
+      {
+        "title": "BYD Tang review videos",
+        "url": "https://www.youtube.com/results?search_query=BYD+Tang+review"
+      },
+      {
+        "title": "BYD Tang discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=BYD%20Tang"
       }
     ]
   }

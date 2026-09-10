@@ -54,18 +54,147 @@
     ]
   },
   {
+    "id": "byd-atto2",
+    "brand": "BYD",
+    "model": "Atto 2",
+    "country": "China",
+    "basePrice": 224995,
+    "range": {
+      "min": 312,
+      "max": 430
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Sunroof"
+    ]
+  },
+  {
     "id": "byd-atto3",
     "brand": "BYD",
     "model": "Atto 3 EVO",
     "country": "China",
-    "basePrice": 268000,
+    "basePrice": 279995,
     "range": {
       "min": 470,
       "max": 510
     },
     "features": [
       "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "byd-dolphin",
+    "brand": "BYD",
+    "model": "Dolphin",
+    "country": "China",
+    "basePrice": 214995,
+    "range": {
+      "min": 427,
+      "max": 427
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "byd-dolphin-surf",
+    "brand": "BYD",
+    "model": "Dolphin Surf",
+    "country": "China",
+    "basePrice": 149995,
+    "range": {
+      "min": 220,
+      "max": 322
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
       "Heated Seats"
+    ]
+  },
+  {
+    "id": "byd-seal",
+    "brand": "BYD",
+    "model": "Seal",
+    "country": "China",
+    "basePrice": 319995,
+    "range": {
+      "min": 520,
+      "max": 570
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "byd-seal-u",
+    "brand": "BYD",
+    "model": "Seal U",
+    "country": "China",
+    "basePrice": 279995,
+    "range": {
+      "min": 420,
+      "max": 500
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "byd-sealion7",
+    "brand": "BYD",
+    "model": "Sealion 7",
+    "country": "China",
+    "basePrice": 329995,
+    "range": {
+      "min": 456,
+      "max": 502
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "byd-tang",
+    "brand": "BYD",
+    "model": "Tang",
+    "country": "China",
+    "basePrice": 399995,
+    "range": {
+      "min": 530,
+      "max": 530
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
     ]
   },
   {
@@ -352,20 +481,136 @@
     ]
   },
   {
+    "id": "bmw-i3",
+    "brand": "BMW",
+    "model": "i3",
+    "country": "Germany",
+    "basePrice": 619900,
+    "range": {
+      "min": 892,
+      "max": 892
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
     "id": "bmw-i4",
     "brand": "BMW",
     "model": "i4",
     "country": "Germany",
-    "basePrice": 465000,
+    "basePrice": 449900,
     "range": {
-      "min": 460,
-      "max": 590
+      "min": 428,
+      "max": 613
     },
     "features": [
       "Adaptive Cruise Control",
+      "Advanced Security Suite",
       "Head-Up Display",
-      "Sunroof",
-      "Premium Sound System"
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "bmw-i5",
+    "brand": "BMW",
+    "model": "i5",
+    "country": "Germany",
+    "basePrice": 544900,
+    "range": {
+      "min": 516,
+      "max": 604
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "bmw-i7",
+    "brand": "BMW",
+    "model": "i7",
+    "country": "Germany",
+    "basePrice": 1099900,
+    "range": {
+      "min": 686,
+      "max": 727
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "bmw-ix",
+    "brand": "BMW",
+    "model": "iX",
+    "country": "Germany",
+    "basePrice": 699900,
+    "range": {
+      "min": 490,
+      "max": 701
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "bmw-ix1",
+    "brand": "BMW",
+    "model": "iX1",
+    "country": "Germany",
+    "basePrice": 369900,
+    "range": {
+      "min": 429,
+      "max": 514
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "bmw-ix2",
+    "brand": "BMW",
+    "model": "iX2",
+    "country": "Germany",
+    "basePrice": 379900,
+    "range": {
+      "min": 444,
+      "max": 512
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
     ]
   },
   {
@@ -526,6 +771,25 @@
     "range": {
       "min": 598,
       "max": 698
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "bmw-ix3",
+    "brand": "BMW",
+    "model": "iX3",
+    "country": "Hungary",
+    "basePrice": 519900,
+    "range": {
+      "min": 628,
+      "max": 805
     },
     "features": [
       "Adaptive Cruise Control",
