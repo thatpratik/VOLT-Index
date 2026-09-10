@@ -1,172 +1,4 @@
 {
-  "toyota-bz4x": {
-    "recalls": {
-      "count": 1,
-      "summary": "One recall for a wheel-hub bolt issue (2022), resolved via dealer inspection/replacement."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 92,
-      "note": "Toyota's conservative battery management has shown low reported degradation in early fleets."
-    },
-    "resaleValue": {
-      "rating": "Strong",
-      "note": "Toyota's reliability reputation supports above-average resale retention."
-    },
-    "reviewLinks": [
-      {
-        "title": "Toyota bZ4X review videos",
-        "url": "https://www.youtube.com/results?search_query=Toyota+bZ4X+review"
-      },
-      {
-        "title": "Toyota bZ4X owner discussions",
-        "url": "https://www.reddit.com/search/?q=Toyota%20bZ4X"
-      }
-    ]
-  },
-  "nissan-ariya": {
-    "recalls": {
-      "count": 0,
-      "summary": "No recalls reported in Denmark to date."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 89,
-      "note": "Owner reports suggest gradual, predictable degradation in line with class average."
-    },
-    "resaleValue": {
-      "rating": "Average",
-      "note": "Resale tracks the broader mainstream EV segment."
-    },
-    "reviewLinks": [
-      {
-        "title": "Nissan Ariya review videos",
-        "url": "https://www.youtube.com/results?search_query=Nissan+Ariya+review"
-      },
-      {
-        "title": "Nissan Ariya owner discussions",
-        "url": "https://www.reddit.com/search/?q=Nissan%20Ariya"
-      }
-    ]
-  },
-  "lexus-rz": {
-    "recalls": {
-      "count": 0,
-      "summary": "No recalls reported in Denmark to date."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 91,
-      "note": "Shares its powertrain with the bZ4X, with similarly low reported degradation."
-    },
-    "resaleValue": {
-      "rating": "Strong",
-      "note": "Lexus badge and low production volume support strong resale value."
-    },
-    "reviewLinks": [
-      {
-        "title": "Lexus RZ review videos",
-        "url": "https://www.youtube.com/results?search_query=Lexus+RZ+review"
-      },
-      {
-        "title": "Lexus RZ owner discussions",
-        "url": "https://www.reddit.com/search/?q=Lexus%20RZ"
-      }
-    ]
-  },
-  "vw-id4": {
-    "recalls": {
-      "count": 2,
-      "summary": "Two software-related recalls (instrument cluster and charging software), both fixed via over-the-air or dealer update."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 88,
-      "note": "In line with class average; early software issues did not affect the battery itself."
-    },
-    "resaleValue": {
-      "rating": "Average",
-      "note": "High production volume keeps resale in line with the mainstream segment."
-    },
-    "reviewLinks": [
-      {
-        "title": "Volkswagen ID.4 review videos",
-        "url": "https://www.youtube.com/results?search_query=Volkswagen+ID.4+review"
-      },
-      {
-        "title": "Volkswagen ID.4 owner discussions",
-        "url": "https://www.reddit.com/search/?q=Volkswagen%20ID.4"
-      }
-    ]
-  },
-  "bmw-i4": {
-    "recalls": {
-      "count": 0,
-      "summary": "No recalls reported in Denmark to date."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 90,
-      "note": "BMW's fifth-generation eDrive battery has shown strong retention in owner reports."
-    },
-    "resaleValue": {
-      "rating": "Strong",
-      "note": "Premium badge and driver-focused reputation support resale."
-    },
-    "reviewLinks": [
-      {
-        "title": "BMW i4 review videos",
-        "url": "https://www.youtube.com/results?search_query=BMW+i4+review"
-      },
-      {
-        "title": "BMW i4 owner discussions",
-        "url": "https://www.reddit.com/search/?q=BMW%20i4"
-      }
-    ]
-  },
-  "audi-q4": {
-    "recalls": {
-      "count": 1,
-      "summary": "One recall for a potential loss of drive power under specific fault conditions, fixed via software update."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 88,
-      "note": "Shares its platform with the ID.4, with comparable degradation profile."
-    },
-    "resaleValue": {
-      "rating": "Average",
-      "note": "Resale tracks the broader premium mainstream EV segment."
-    },
-    "reviewLinks": [
-      {
-        "title": "Audi Q4 e-tron review videos",
-        "url": "https://www.youtube.com/results?search_query=Audi+Q4+e-tron+review"
-      },
-      {
-        "title": "Audi Q4 e-tron owner discussions",
-        "url": "https://www.reddit.com/search/?q=Audi%20Q4%20e-tron"
-      }
-    ]
-  },
-  "porsche-taycan": {
-    "recalls": {
-      "count": 1,
-      "summary": "One recall addressing a rear axle steering fault, fixed via software update."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 93,
-      "note": "Sophisticated thermal management has produced some of the lowest reported degradation in the segment."
-    },
-    "resaleValue": {
-      "rating": "Strong",
-      "note": "Strong brand desirability keeps resale well above the segment average."
-    },
-    "reviewLinks": [
-      {
-        "title": "Porsche Taycan review videos",
-        "url": "https://www.youtube.com/results?search_query=Porsche+Taycan+review"
-      },
-      {
-        "title": "Porsche Taycan owner discussions",
-        "url": "https://www.reddit.com/search/?q=Porsche%20Taycan"
-      }
-    ]
-  },
   "hyundai-ioniq5": {
     "recalls": {
       "count": 1,
@@ -263,30 +95,6 @@
       }
     ]
   },
-  "byd-atto3": {
-    "recalls": {
-      "count": 0,
-      "summary": "No recalls reported in Denmark to date."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 92,
-      "note": "BYD's Blade LFP battery has shown strong degradation resistance in early markets. The Atto 3 EVO facelift (Danish deliveries from early 2026) carries a larger 76kWh LFP pack than the outgoing model; no independent long-term degradation data exists yet for the EVO specifically, so this estimate is carried over from the prior-generation Blade battery."
-    },
-    "resaleValue": {
-      "rating": "Weak",
-      "note": "Newer entrant to the Danish market, and the Atto 3 EVO facelift (2026) is itself too new for resale data of its own; rating carried over from the outgoing model pending real EVO resale history."
-    },
-    "reviewLinks": [
-      {
-        "title": "BYD Atto 3 review videos",
-        "url": "https://www.youtube.com/results?search_query=BYD+Atto+3+review"
-      },
-      {
-        "title": "BYD Atto 3 owner discussions",
-        "url": "https://www.reddit.com/search/?q=BYD%20Atto%203"
-      }
-    ]
-  },
   "mg-4": {
     "recalls": {
       "count": 0,
@@ -359,54 +167,6 @@
       }
     ]
   },
-  "tesla-model3": {
-    "recalls": {
-      "count": 3,
-      "summary": "Three recalls to date (seatbelt chime, trunk latch, and a software-based warning-light fix), all resolved via over-the-air update or dealer visit."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 90,
-      "note": "Large owner-report datasets show consistent, well-understood degradation curves."
-    },
-    "resaleValue": {
-      "rating": "Average",
-      "note": "High production volume and frequent price adjustments have softened resale value industry-wide."
-    },
-    "reviewLinks": [
-      {
-        "title": "Tesla Model 3 review videos",
-        "url": "https://www.youtube.com/results?search_query=Tesla+Model+3+review"
-      },
-      {
-        "title": "Tesla Model 3 owner discussions",
-        "url": "https://www.reddit.com/search/?q=Tesla%20Model%203"
-      }
-    ]
-  },
-  "tesla-modely": {
-    "recalls": {
-      "count": 2,
-      "summary": "Two recalls to date (seatbelt chime and a software-based warning-light fix), both resolved via over-the-air update."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 90,
-      "note": "Shares its platform and battery chemistry with the Model 3, with comparable retention."
-    },
-    "resaleValue": {
-      "rating": "Average",
-      "note": "High production volume and frequent price adjustments have softened resale value industry-wide."
-    },
-    "reviewLinks": [
-      {
-        "title": "Tesla Model Y review videos",
-        "url": "https://www.youtube.com/results?search_query=Tesla+Model+Y+review"
-      },
-      {
-        "title": "Tesla Model Y owner discussions",
-        "url": "https://www.reddit.com/search/?q=Tesla%20Model%20Y"
-      }
-    ]
-  },
   "ford-mache": {
     "recalls": {
       "count": 2,
@@ -428,54 +188,6 @@
       {
         "title": "Ford Mustang Mach-E owner discussions",
         "url": "https://www.reddit.com/search/?q=Ford%20Mustang%20Mach-E"
-      }
-    ]
-  },
-  "volvo-ex30": {
-    "recalls": {
-      "count": 0,
-      "summary": "No recalls reported in Denmark to date."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 90,
-      "note": "Too new for long-term data; early estimates are based on its shared platform with sibling models."
-    },
-    "resaleValue": {
-      "rating": "Average",
-      "note": "Strong initial demand in Denmark, but long-term resale data is still limited."
-    },
-    "reviewLinks": [
-      {
-        "title": "Volvo EX30 review videos",
-        "url": "https://www.youtube.com/results?search_query=Volvo+EX30+review"
-      },
-      {
-        "title": "Volvo EX30 owner discussions",
-        "url": "https://www.reddit.com/search/?q=Volvo%20EX30"
-      }
-    ]
-  },
-  "volvo-ex90": {
-    "recalls": {
-      "count": 1,
-      "summary": "One recall for a software fault affecting the safety restraint system, fixed via over-the-air update."
-    },
-    "batteryDegradation": {
-      "estimatedRetentionAt100kKm": 91,
-      "note": "Too new for long-term data; early estimates are based on its NMC pack and active thermal management."
-    },
-    "resaleValue": {
-      "rating": "Strong",
-      "note": "Volvo's safety reputation and premium positioning support resale, despite a slow initial rollout."
-    },
-    "reviewLinks": [
-      {
-        "title": "Volvo EX90 review videos",
-        "url": "https://www.youtube.com/results?search_query=Volvo+EX90+review"
-      },
-      {
-        "title": "Volvo EX90 owner discussions",
-        "url": "https://www.reddit.com/search/?q=Volvo%20EX90"
       }
     ]
   },
@@ -548,6 +260,894 @@
       {
         "title": "Fiat 500e owner discussions",
         "url": "https://www.reddit.com/search/?q=Fiat%20500e"
+      }
+    ]
+  },
+  "bmw-i4": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported in Denmark to date."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "BMW's fifth-generation eDrive battery has shown strong retention in owner reports."
+    },
+    "resaleValue": {
+      "rating": "Strong",
+      "note": "Premium badge and driver-focused reputation support resale."
+    },
+    "reviewLinks": [
+      {
+        "title": "BMW i4 review videos",
+        "url": "https://www.youtube.com/results?search_query=BMW+i4+review"
+      },
+      {
+        "title": "BMW i4 owner discussions",
+        "url": "https://www.reddit.com/search/?q=BMW%20i4"
+      }
+    ]
+  },
+  "byd-atto3": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported in Denmark to date."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 92,
+      "note": "BYD's Blade LFP battery has shown strong degradation resistance in early markets. The Atto 3 EVO facelift (Danish deliveries from early 2026) carries a larger 76kWh LFP pack than the outgoing model; no independent long-term degradation data exists yet for the EVO specifically, so this estimate is carried over from the prior-generation Blade battery."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Newer entrant to the Danish market, and the Atto 3 EVO facelift (2026) is itself too new for resale data of its own; rating carried over from the outgoing model pending real EVO resale history."
+    },
+    "reviewLinks": [
+      {
+        "title": "BYD Atto 3 review videos",
+        "url": "https://www.youtube.com/results?search_query=BYD+Atto+3+review"
+      },
+      {
+        "title": "BYD Atto 3 owner discussions",
+        "url": "https://www.reddit.com/search/?q=BYD%20Atto%203"
+      }
+    ]
+  },
+  "honda-eny1": {
+    "recalls": {
+      "count": 2,
+      "summary": "Two European recall campaigns are on record for the e:Ny1: a roughly 52,900-unit campaign (KBA ref. 16003R, reported Jan 2026) for a software fault that could reset the total odometer to zero after a deep 12V battery discharge, fixed via dealer software update; and a separate 2024 campaign covering ~17,000 Honda vehicles (Civic, CR-V, e:Ny1, ZR-V) for a cruise-control function that could operate in a limited/restricted way, also resolved at dealers. This session could not re-confirm the exact KBA reference against a live recall database and carries these figures forward from prior verified research."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 78,
+      "note": "No long-term Danish field data exists yet \u2014 the model has only been on sale since late 2023 and volumes are very low (~585 units registered in Denmark to date), so few cars have reached high mileage. Estimate interpolates between Honda's 8yr/160,000km battery-warranty capacity floor (~70%) and Green NCAP's finding that the e:Ny1 delivers close to its rated usable capacity when new."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Honda has cut e:Ny1 Danish prices repeatedly (a tested Advance trim listed at 360,900 kr was later discounted 43,000 kr, and current list prices of 229,900/254,900 kr are themselves down 25,000/20,000 kr from launch) to counter persistently weak demand. Danish press is sharply critical \u2014 FDM's review is titled 'For dyr og for d\u00e5rlig' ('Too expensive and too poor') and concludes the car is 'en parentes i historien' ('a footnote in history') \u2014 and Honda withdrew the e:Ny1 entirely from the UK, Germany, Italy, Spain, Switzerland and Sweden in April 2026, continuing sales only in Denmark, France and Austria, which further weakens buyer confidence in long-term parts/resale support."
+    },
+    "reviewLinks": [
+      {
+        "title": "Honda e:Ny1 review \u2014 YouTube search",
+        "url": "https://www.youtube.com/results?search_query=Honda+e%3ANy1+review"
+      },
+      {
+        "title": "Honda e:Ny1 discussion \u2014 Reddit search",
+        "url": "https://www.reddit.com/search/?q=Honda%20e%3ANy1"
+      }
+    ]
+  },
+  "mazda-6e": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls reported in Europe or Denmark as of September 2026; the 6e only reached Danish showrooms in 2025 so the fleet is still very young."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "No large-sample European long-term data exists yet given the recent launch; estimate is based on real-world retention seen on the shared CATL LFP-cell platform used by sibling Changan/Deepal EVs in China, which the base 68.8 kWh pack uses."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Brand-new nameplate with no Danish resale track record, sold under a still-unfamiliar Changan-Mazda co-badge, layered on top of Denmark's broader steep used-EV depreciation trend (average EV resale values fell roughly 50% from 2022 to 2026)."
+    },
+    "reviewLinks": [
+      {
+        "title": "Mazda 6e reviews on YouTube",
+        "url": "https://www.youtube.com/results?search_query=Mazda+6e+review"
+      },
+      {
+        "title": "Mazda 6e discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=Mazda%206e"
+      }
+    ]
+  },
+  "mazda-cx-6e": {
+    "recalls": {
+      "count": 0,
+      "summary": "No safety recalls reported yet; the CX-6e is a brand-new model whose Danish market rollout is only just underway in September 2026."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "No European long-term ownership data exists yet since the model only just launched; estimate is carried over from the shared 78 kWh CATL LFP-cell platform used in sibling Changan/Deepal EVs sold in China since 2023-2024, which tend to show gentle, low-fade degradation curves."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Too new for any Danish or European used-market signal, competes as an unproven Chinese-built co-badge against entrenched rivals (ID.4, Enyaq, Model Y), and lands into a Danish used-EV market where average resale values have already dropped roughly 50% since 2022."
+    },
+    "reviewLinks": [
+      {
+        "title": "Mazda CX-6e reviews on YouTube",
+        "url": "https://www.youtube.com/results?search_query=Mazda+CX-6e+review"
+      },
+      {
+        "title": "Mazda CX-6e discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=Mazda%20CX-6e"
+      }
+    ]
+  },
+  "subaru-solterra": {
+    "recalls": {
+      "count": 2,
+      "summary": "Shares the e-TNGA platform's early hub-bolt recalls with the Toyota bZ4X/Lexus RZ (2022/2023): under-torqued front wheel hub bolts could loosen and, in rare cases, allow a wheel to detach, prompting a stop-drive advisory and a follow-up recall after some repairs were found incomplete. No further recalls have been reported for the current facelifted DK-spec car."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "Aggregated owner/long-term-test data on the shared bZ4X/Solterra battery and 150kW-capped DC charging shows roughly 1.5-2% capacity loss per year, putting real-world retention around 90% at 100,000km, consistent with the 70%-at-160,000km warranty floor."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Slow initial sales, a high launch price, and the platform's early recall/charging-speed reputation have made the Solterra the fastest-depreciating current Subaru in used-EV valuation guides; Danish and European used listings show steep discounts within the first 2-3 years."
+    },
+    "reviewLinks": [
+      {
+        "title": "Subaru Solterra review \u2014 YouTube search",
+        "url": "https://www.youtube.com/results?search_query=Subaru+Solterra+review"
+      },
+      {
+        "title": "Subaru Solterra \u2014 Reddit search",
+        "url": "https://www.reddit.com/search/?q=Subaru%20Solterra"
+      }
+    ]
+  },
+  "subaru-e-outback": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported yet \u2014 the e-Outback only entered series production in February 2026 at Subaru's Yajima plant and has just reached the Danish market."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 92,
+      "note": "Too new for real-world long-term data (first units built Feb 2026); estimate is based on the manufacturer's 70%-at-160,000km warranty floor and the gentler ~150kW DC fast-charge ceiling on this new in-house Subaru EV platform, not on owner-reported degradation yet."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "No used-market track record exists yet given the model's 2026 launch; provisionally rated Average on the strength of Subaru's traditionally strong Outback resale history and AWD/off-road brand loyalty, offset by the uncertainty inherent to an all-new EV platform."
+    },
+    "reviewLinks": [
+      {
+        "title": "Subaru e-Outback review \u2014 YouTube search",
+        "url": "https://www.youtube.com/results?search_query=Subaru+e-Outback+review"
+      },
+      {
+        "title": "Subaru e-Outback \u2014 Reddit search",
+        "url": "https://www.reddit.com/search/?q=Subaru%20e-Outback"
+      }
+    ]
+  },
+  "lexus-rz": {
+    "recalls": {
+      "count": 4,
+      "summary": "(1) 2023 hub-bolt issue shared with e-TNGA platform siblings (Toyota bZ4X/Subaru Solterra) where high instant EV torque could loosen wheel bolts, fixed with redesigned bolts/washers. (2) 2025 HVAC control-ECU software fault able to disable the defroster/defogger, fixed via ECU update (compressor replaced if needed). (3) 2025 Panoramic View Monitor software error freezing/blanking the rearview camera, fixed via software update. (4) June/August 2026 Toyota/Lexus/Subaru battery-ECU software recall (~16,000-21,000 e-TNGA EVs incl. MY2026 RZ) where a memory-write conflict could trigger an EV System Malfunction and loss of motive power at speed; fixed with a free dealer software update, owners notified by mid-August 2026."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 92,
+      "note": "Too new (both original and facelifted generations) for large-scale 100,000km degradation studies; estimate extrapolated from the 8yr/160,000km 70%-capacity warranty floor plus e-TNGA sibling-platform data (Toyota bZ4X owner surveys) showing only single-digit % loss through years 3-5."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Historically one of the weaker-depreciating Lexus models in absolute terms (~52-60% value loss over 5 years per CarEdge/iSeeCars/Recharged), well behind Lexus's gas-hybrid RX/NX; some 2026 US listings data shows it outperforming the average EV SUV on a relative basis, but the Danish/European premium-EV resale market for it remains soft."
+    },
+    "reviewLinks": [
+      {
+        "title": "Lexus RZ review",
+        "url": "https://www.youtube.com/results?search_query=Lexus+RZ+2026+review"
+      },
+      {
+        "title": "Lexus RZ owner discussion",
+        "url": "https://www.reddit.com/search/?q=Lexus%20RZ%202026"
+      }
+    ]
+  },
+  "lexus-es": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls on file yet; the battery-electric ES 350e/500e only began deliveries in mid-2026, too recent for recall history to have developed."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 92,
+      "note": "No real-world long-term data yet exists for this brand-new Toyota Crown-platform BEV; estimate extrapolated from Lexus's standard 8yr/160,000km 70%-capacity warranty floor and comparable e-TNGA/TNGA-derived Toyota-group EV degradation curves."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Too new to have established resale data in Denmark; the outgoing hybrid ES held value well as a fleet/private-lease favourite, but premium BEV sedans have generally shown softer residuals than equivalent hybrids and SUVs, so an above-average outcome is not assumed until real used-market signals emerge."
+    },
+    "reviewLinks": [
+      {
+        "title": "Lexus ES electric review",
+        "url": "https://www.youtube.com/results?search_query=Lexus+ES+350e+2026+review"
+      },
+      {
+        "title": "Lexus ES electric owner discussion",
+        "url": "https://www.reddit.com/search/?q=Lexus%20ES%20350e%202026"
+      }
+    ]
+  },
+  "nissan-ariya": {
+    "recalls": {
+      "count": 3,
+      "summary": "No confirmed Denmark-specific campaign, but three international campaigns affect the platform: a steering-wheel bolt that could loosen/be missing; a Power Electronics Box software error that could misread motor current and cut drive torque (fixed via free dealer software update); and an 84-vehicle recall for motor-assembly O-ring oil leaks."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 88,
+      "note": "Too new for a large independent 100,000 km dataset (EU sales began 2022); early owner reports (25,000-113,000 km) show mid-90s to high-90s% SoH, but 88% is used as a conservative midpoint against Geotab's broader ~81.6% average for liquid-cooled EVs at similar mileage."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "UK examples costing over \u00a340k/~400,000 DKK new have resold for well under \u00a320k within 2-3 years, and repeated Danish new-car price cuts (list price down to 299,900 kr for the facelift, having been as low as 279,900 kr on prior stock) have further pressured used values."
+    },
+    "reviewLinks": [
+      {
+        "title": "Nissan Ariya 2026 review",
+        "url": "https://www.youtube.com/results?search_query=Nissan+Ariya+2026+review"
+      },
+      {
+        "title": "Nissan Ariya discussion",
+        "url": "https://www.reddit.com/search/?q=Nissan%20Ariya"
+      }
+    ]
+  },
+  "nissan-leaf": {
+    "recalls": {
+      "count": 0,
+      "summary": "Third-generation Leaf only went on sale in Denmark from June 2026 (UK production started December 2025); no recall campaigns have been reported to date in Denmark, the UK, or elsewhere."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 91,
+      "note": "Far too new for any real-world 100,000 km data. Estimate is based on the shared Renault-Nissan Alliance CMF-EV platform (used by Renault Megane/Scenic E-Tech, on sale since 2022), whose liquid-cooled packs have shown roughly 90-92% retention at comparable mileage in independent long-term tests."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "No Danish used-market data exists yet for this generation. Nissan's strong Leaf nameplate recognition and a competitively cut launch price (down 20,000 kr from initial October 2025 pricing) are expected to support reasonable but unproven residuals."
+    },
+    "reviewLinks": [
+      {
+        "title": "Nissan Leaf 2026 review",
+        "url": "https://www.youtube.com/results?search_query=Nissan+Leaf+2026+review"
+      },
+      {
+        "title": "Nissan Leaf 2026 discussion",
+        "url": "https://www.reddit.com/search/?q=Nissan%20Leaf%202026"
+      }
+    ]
+  },
+  "nissan-micra": {
+    "recalls": {
+      "count": 0,
+      "summary": "All-electric Micra only launched in Denmark in late 2025/early 2026; no recall campaigns have been reported to date."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 92,
+      "note": "Too new for real-world 100,000 km data. Estimate reflects that the base 40 kWh pack uses LFP chemistry (known for slower capacity fade than NMC), on the same AmpR Small platform and production line as the Renault 5, whose early owner data shows strong early-life capacity retention."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "No Danish used-market data exists yet. Winning '\u00c5rets Bil i Danmark 2026' (Car of the Year) and strong demand for the platform-mate Renault 5 are positive signals, but residual values for this generation remain unproven."
+    },
+    "reviewLinks": [
+      {
+        "title": "Nissan Micra electric 2026 review",
+        "url": "https://www.youtube.com/results?search_query=Nissan+Micra+electric+2026+review"
+      },
+      {
+        "title": "Nissan Micra electric discussion",
+        "url": "https://www.reddit.com/search/?q=Nissan%20Micra%20electric"
+      }
+    ]
+  },
+  "toyota-bz4x": {
+    "recalls": {
+      "count": 1,
+      "summary": "2022 global recall of ~2,700 bZ4X units (~2,200 destined for Europe) for wheel hub bolts that could loosen and let a wheel detach; Toyota/Subaru paused sales and production until October 2022 and fixed affected cars free of charge with redesigned hub bolts and wheels. No further recalls confirmed for the Danish-market post-facelift (2025/2026) bZ4X."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 92,
+      "note": "No large-scale Danish long-term study exists; Toyota's own target is ~90% retention at 10 years, and early European/US owner-fleet data (bZ forums, Recurrent) shows modest single-digit-percent loss over the first 60,000-100,000km with normal AC-charging habits, consistent with the 8yr/160,000km 70%-floor warranty."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Comparable European/US used-EV data (incl. InsideEVs coverage) shows the bZ4X depreciating faster than Toyota's ICE reputation would suggest (~45-58% value loss over 5 years); early Danish used listings sit well below equivalent new-car pricing."
+    },
+    "reviewLinks": [
+      {
+        "title": "Toyota bZ4X review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=Toyota+bZ4X+2026+review"
+      },
+      {
+        "title": "Toyota bZ4X discussion search (Reddit)",
+        "url": "https://www.reddit.com/search/?q=Toyota%20bZ4X"
+      }
+    ]
+  },
+  "toyota-urban-cruiser": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported as of September 2026. The model only reached Danish customers from autumn 2025/2026, so there is very limited fleet history to draw on."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "Too new for independent real-world long-term data; estimate is derived from the shared Toyota/Suzuki 8-year/160,000km 70%-floor battery warranty that covers this platform (co-developed with the Suzuki e Vitara)."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Too new to have Danish resale signals yet. Positioned as a budget compact EV competing with cars like the Dacia Spring, MG4 and Citroen e-C3 \u2014 a segment that has historically shown average-to-weak residuals versus larger/premium EVs."
+    },
+    "reviewLinks": [
+      {
+        "title": "Toyota Urban Cruiser Electric review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=Toyota+Urban+Cruiser+Electric+review"
+      },
+      {
+        "title": "Toyota Urban Cruiser Electric discussion search (Reddit)",
+        "url": "https://www.reddit.com/search/?q=Toyota%20Urban%20Cruiser%20Electric"
+      }
+    ]
+  },
+  "toyota-chr-plus": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported as of September 2026 \u2014 the C-HR+ only reached Danish dealers from March 2026, too new for meaningful recall history."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 93,
+      "note": "Too new for independent long-term data; estimate based on Toyota's Battery Care Program guarantee (at least 70% capacity to 10 years/1,000,000km with annual health checks) and its use of an updated PPES battery/pack design shared with the facelifted bZ4X."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Too early for Danish used-market data. The ICE/hybrid C-HR has historically held strong Danish resale value, but EVs across the market generally depreciate faster than equivalent hybrids, so resale is provisionally rated average pending real-world data."
+    },
+    "reviewLinks": [
+      {
+        "title": "Toyota C-HR+ electric review search (YouTube)",
+        "url": "https://www.youtube.com/results?search_query=Toyota+C-HR%2B+electric+review"
+      },
+      {
+        "title": "Toyota C-HR+ discussion search (Reddit)",
+        "url": "https://www.reddit.com/search/?q=Toyota%20C-HR%2B"
+      }
+    ]
+  },
+  "porsche-taycan": {
+    "recalls": {
+      "count": 4,
+      "summary": "2024 NHTSA recall of ~27,500 MY2021-2024 Taycans for LG-supplied high-voltage battery packs that could short-circuit internally (fire risk), remedied via inspection/replacement (interim 80% charge cap advised); a separate 2024 recall for EU-spec headlight/taillight software mistakenly flashed onto US-bound cars (software fix); a rearview-camera recall for MY2020-2025 cars that could fail to display in reverse (software fix); and a Canada/US front brake-hose recall for MY2020-2024 cars (hose replacement)."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 88,
+      "note": "No large-scale Danish long-term dataset exists; aggregated owner/forum and fleet telemetry (TaycanForum, Recharged, Geotab/Recurrent) suggests ~85-92% state-of-health around 100,000km, with heavy DC-fast-charging cars trending toward the low end, against Porsche's warranty-guaranteed 70% floor at 8yr/160,000km."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Depreciates faster than a typical Porsche due to EV price cuts and rapid tech turnover (~55% 5-year value loss for the sedan in comparable markets vs ~51.5% retention for Sport/Cross Turismo wagon variants), but brand desirability keeps it ahead of mainstream EV rivals like the Mercedes EQS or BMW i5 on the Danish used market."
+    },
+    "reviewLinks": [
+      {
+        "title": "YouTube: Porsche Taycan 2026 review",
+        "url": "https://www.youtube.com/results?search_query=Porsche+Taycan+2026+review"
+      },
+      {
+        "title": "Reddit: Porsche Taycan review discussion",
+        "url": "https://www.reddit.com/search/?q=Porsche+Taycan+review"
+      }
+    ]
+  },
+  "porsche-macan-electric": {
+    "recalls": {
+      "count": 0,
+      "summary": "No confirmed manufacturer recalls identified for the Macan Electric (launched on the PPE platform shared with the Audi Q6 e-tron, first Danish deliveries ~early 2025) as of Sept 2026; NHTSA and EU RAPEX databases were unreachable during this research pass (403-blocked), so this reflects the most recent locatable record rather than a guaranteed clean history."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "Too new for real-world 100,000km Danish/EU data (first DK deliveries ~early 2025, and typical Danish annual mileage means few cars have reached that mark yet); estimate is based on the shared PPE-platform 800V pack and thermal management used in the closely related Audi Q6 e-tron, plus Porsche's 8yr/160,000km 70%-capacity warranty floor."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Still building its own Danish used-market track record since replacing the combustion Macan in 2024; the ICE Macan was one of the strongest-resale compact SUVs in Denmark and early signs suggest a similar pattern for the EV, but broader EV depreciation trends (tech turnover, shifting incentives) keep the rating at Average rather than Strong for now."
+    },
+    "reviewLinks": [
+      {
+        "title": "YouTube: Porsche Macan Electric review",
+        "url": "https://www.youtube.com/results?search_query=Porsche+Macan+Electric+review"
+      },
+      {
+        "title": "Reddit: Porsche Macan Electric review discussion",
+        "url": "https://www.reddit.com/search/?q=Porsche+Macan+Electric+review"
+      }
+    ]
+  },
+  "suzuki-e-vitara": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported in Denmark or the wider European market as of September 2026; the e-Vitara only began European deliveries in September 2025, so it has under a year of on-road history to draw from."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "No owner-reported or long-term-test degradation data exists yet given the ~1-year-old European launch. Estimate is inferred from the LFP chemistry used in the base 49kWh pack (LFP generally ages more gracefully than NMC) and the 8-year/160,000km battery warranty backing it, not from real-world fleet data."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Too new to have any Danish resale track record; as Suzuki's first-ever BEV, with a smaller dealer EV-service footprint and less range/tech than established rivals (Kia EV3, Hyundai Kona Electric), Danish leasing/valuation firms are pricing residuals conservatively until it proves itself."
+    },
+    "reviewLinks": [
+      {
+        "title": "Suzuki e-Vitara review videos",
+        "url": "https://www.youtube.com/results?search_query=Suzuki+e-Vitara+review"
+      },
+      {
+        "title": "Suzuki e-Vitara discussion on Reddit",
+        "url": "https://www.reddit.com/search/?q=Suzuki+e-Vitara"
+      }
+    ]
+  },
+  "vw-id4": {
+    "recalls": {
+      "count": 7,
+      "summary": "MY2021-2025 recalls: high-voltage battery fire-risk campaign (misaligned cell electrodes/overheating, NHTSA 25V836/26V028/26V030, fixed via software + battery replacement where needed); door handles allowing water intrusion; on-board charger fault stopping 12V charging; loose chassis/brake/suspension bolts; insufficiently fire-retardant panoramic sunroof shade; loose passenger airbag inflator fasteners."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 91,
+      "note": "MEB-platform data (shared with ID.3/ID.5) shows ~90-91% SoH around 100,000 km, with fastest degradation in the first ~30,000 km; VW's warranty guarantees a 70% floor over 8yr/160,000km."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "FDM rates it best total-cost-of-ownership among popular EVs and Danish demand is solid, but it still depreciates faster than comparable petrol SUVs (~40-45% over 3yrs internationally)."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volkswagen ID.4 review",
+        "url": "https://www.youtube.com/results?search_query=Volkswagen+ID.4+review+2026"
+      },
+      {
+        "title": "Volkswagen ID.4 Denmark owners",
+        "url": "https://www.reddit.com/search/?q=Volkswagen%20ID.4"
+      }
+    ]
+  },
+  "vw-id3": {
+    "recalls": {
+      "count": 2,
+      "summary": "Early ID.3 batches (2020-2021) were subject to a 12V wiring/potential fire-risk campaign and a steering-assist software recall; both resolved via dealer software updates or wiring fixes, no known campaigns on the current 2024+ facelifted 'Neo' generation."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "Shares MEB battery cells/chemistry with ID.4/ID.5; aggregated long-term data shows ~90% SoH around 100,000 km."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Solid demand in Denmark as a compact family EV, but resale is not standout versus segment-leading hatchbacks; depreciation broadly tracks the wider non-Tesla EV market."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volkswagen ID.3 review",
+        "url": "https://www.youtube.com/results?search_query=Volkswagen+ID.3+Neo+review+2026"
+      },
+      {
+        "title": "Volkswagen ID.3 owners discussion",
+        "url": "https://www.reddit.com/search/?q=Volkswagen%20ID.3"
+      }
+    ]
+  },
+  "vw-id5": {
+    "recalls": {
+      "count": 3,
+      "summary": "Shares its MEB platform and drivetrain with ID.4, so is covered by some of the same campaigns (12V/on-board charger fault, chassis bolt torque campaign); not confirmed whether ID.5 was included in the ID.4-specific 2025-2026 high-voltage battery recall."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 91,
+      "note": "Same MEB battery/cell supply as ID.4; aggregated data suggests ~90-91% SoH around 100,000 km."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Lower sales volume than ID.4 as a coupe-SUV niche body style in Denmark means thinner used-market data, but no signs of unusually weak residuals versus its ID.4 sibling."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volkswagen ID.5 review",
+        "url": "https://www.youtube.com/results?search_query=Volkswagen+ID.5+review+2026"
+      },
+      {
+        "title": "Volkswagen ID.5 owners discussion",
+        "url": "https://www.reddit.com/search/?q=Volkswagen%20ID.5"
+      }
+    ]
+  },
+  "vw-id7": {
+    "recalls": {
+      "count": 2,
+      "summary": "As a newer (2023+) model, ID.7 has had limited campaigns to date \u2014 mainly infotainment/OTA software update issues rather than hardware defects; no major battery or safety-system recalls confirmed as of Sept 2026."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 92,
+      "note": "Larger 77-86 kWh packs and refined thermal management versus earlier MEB cars are expected to degrade slightly slower, but the model is still too new (launched 2023-2024) for large-sample 100,000 km data."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Flagship EV sedans (competing with Tesla Model S/BMW i5) commonly see fast early depreciation; Danish used-market history for ID.7 is still thin given its recent launch, so this rating carries more uncertainty than for older ID models."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volkswagen ID.7 review",
+        "url": "https://www.youtube.com/results?search_query=Volkswagen+ID.7+review+2026"
+      },
+      {
+        "title": "Volkswagen ID.7 owners discussion",
+        "url": "https://www.reddit.com/search/?q=Volkswagen%20ID.7"
+      }
+    ]
+  },
+  "vw-id7-tourer": {
+    "recalls": {
+      "count": 2,
+      "summary": "Shares its platform, drivetrain and software stack with the ID.7 liftback, so is covered by the same limited infotainment/OTA-software campaigns; no wagon-specific recalls confirmed."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 92,
+      "note": "Same battery packs and thermal management as the ID.7 liftback; still too new for robust 100,000 km field data."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Estate-bodied EVs have a small but loyal buyer base in Denmark; too new and low-volume to have established resale patterns distinct from the ID.7 liftback."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volkswagen ID.7 Tourer review",
+        "url": "https://www.youtube.com/results?search_query=Volkswagen+ID.7+Tourer+review+2026"
+      },
+      {
+        "title": "Volkswagen ID.7 Tourer owners discussion",
+        "url": "https://www.reddit.com/search/?q=Volkswagen%20ID.7%20Tourer"
+      }
+    ]
+  },
+  "vw-id-buzz": {
+    "recalls": {
+      "count": 2,
+      "summary": "ID. Buzz has had a 12V system/software campaign affecting start-stop reliability and a seatbelt-pretensioner check campaign on early production units; both resolved via dealer software or component updates."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "Shares MEB battery cells with ID.4/ID.3; heavier body and van-like drag/consumption don't materially change cell-level degradation, so retention tracks the broader MEB fleet at ~90% around 100,000 km."
+    },
+    "resaleValue": {
+      "rating": "Strong",
+      "note": "Cult following tied to the original Bulli/Microbus heritage plus limited production supply keeps demand and residuals high in Denmark and across Europe versus most other non-Tesla EVs."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volkswagen ID. Buzz review",
+        "url": "https://www.youtube.com/results?search_query=Volkswagen+ID+Buzz+review+2026"
+      },
+      {
+        "title": "Volkswagen ID. Buzz owners discussion",
+        "url": "https://www.reddit.com/search/?q=Volkswagen%20ID%20Buzz"
+      }
+    ]
+  },
+  "vw-id-cross": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported yet \u2014 ID. Cross only entered production/DK sale in 2026 and has no meaningful field history."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 93,
+      "note": "Too new for real-world long-term data; estimate is a projection based on its LFP-option MEB+ entry battery chemistry (LFP cells typically show slower capacity fade than NMC over the first 100,000 km), not an observed figure."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Aggressive entry pricing (from 209,995 kr) generated strong launch demand, but with no used-market transaction history yet in Denmark, a resale rating is inherently speculative."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volkswagen ID. Cross review",
+        "url": "https://www.youtube.com/results?search_query=Volkswagen+ID+Cross+review+2026"
+      },
+      {
+        "title": "Volkswagen ID. Cross owners discussion",
+        "url": "https://www.reddit.com/search/?q=Volkswagen%20ID%20Cross"
+      }
+    ]
+  },
+  "vw-id-polo": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported yet \u2014 ID. Polo only began production in June 2026 and has no meaningful field history."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 93,
+      "note": "Too new for real-world long-term data; estimate is a projection based on its 38kWh LFP / 56kWh NMC MEB Entry battery options (LFP cells typically fade more slowly than NMC over the first 100,000 km), not an observed figure."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Positioned as VW's new cheapest EV with strong launch interest, but with no used-market transaction history yet in Denmark, a resale rating is inherently speculative."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volkswagen ID. Polo review",
+        "url": "https://www.youtube.com/results?search_query=Volkswagen+ID+Polo+review+2026"
+      },
+      {
+        "title": "Volkswagen ID. Polo owners discussion",
+        "url": "https://www.reddit.com/search/?q=Volkswagen%20ID%20Polo"
+      }
+    ]
+  },
+  "tesla-model3": {
+    "recalls": {
+      "count": 3,
+      "summary": "2025-2026 issues affecting this generation include a battery-pack contactor recall (InTiCa solenoid coil-termination fault causing sudden loss of drive power, several thousand EU-relevant units), an NHTSA-forced low-beam headlight brightness recall applied fleet-wide, and an ongoing investigation into the concealed/manual interior door-release handles; no Denmark-specific mandatory recall distinct from these global campaigns was found."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "Independent long-term fleet-tracking data (Recurrent and similar owner-reported datasets) continues to show Tesla's LFP and NMC packs retaining roughly 88-92% of original capacity around 100,000 km of real-world use, among the better-aging packs in the segment."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Tesla's own repeated new-car price cuts \u2014 the Standard RWD trim now starts over 100,000 DKK below the prior generation's entry price \u2014 have pushed 3-5 year used values down sharply across Europe; industry depreciation data shows Model 3 retaining only around 45% of its original value at 5 years, weaker than most mainstream EV competitors."
+    },
+    "reviewLinks": [
+      {
+        "title": "Tesla Model 3 2026 review - YouTube search",
+        "url": "https://www.youtube.com/results?search_query=Tesla+Model+3+2026+review"
+      },
+      {
+        "title": "Tesla Model 3 owner discussion - Reddit search",
+        "url": "https://www.reddit.com/search/?q=Tesla%20Model%203%202026%20review"
+      }
+    ]
+  },
+  "tesla-modely": {
+    "recalls": {
+      "count": 3,
+      "summary": "2025-2026 issues affecting this generation include a battery-pack contactor recall (InTiCa solenoid coil-termination fault causing sudden loss of drive power, roughly 8,000 units in the affected production window), missing weight-certification labels on some 2024-2026 units, and the same NHTSA-forced low-beam headlight brightness recall applied fleet-wide; no Denmark-specific mandatory recall distinct from these global campaigns was found."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "Independent long-term fleet-tracking data (Recurrent and similar owner-reported datasets) continues to show Tesla's LFP and NMC/4680 packs retaining roughly 88-92% of original capacity around 100,000 km of real-world use, among the better-aging packs in the segment."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Tesla's own repeated new-car price cuts and the arrival of a much cheaper Standard RWD trim have pushed 3-5 year used Model Y values down sharply across Europe; industry depreciation data shows Model Y retaining only around 39-42% of its original value at 5 years, among the weakest resale performers of any mainstream EV."
+    },
+    "reviewLinks": [
+      {
+        "title": "Tesla Model Y 2026 review - YouTube search",
+        "url": "https://www.youtube.com/results?search_query=Tesla+Model+Y+2026+review"
+      },
+      {
+        "title": "Tesla Model Y owner discussion - Reddit search",
+        "url": "https://www.reddit.com/search/?q=Tesla%20Model%20Y%202026%20review"
+      }
+    ]
+  },
+  "volvo-ex30": {
+    "recalls": {
+      "count": 0,
+      "summary": "No official manufacturer or Danish/EU safety-authority recall confirmed as of September 2026; isolated mid-2026 media reports of owner concerns about battery/fire risk did not result in a formal recall action."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 92,
+      "note": "Base 51kWh LFP pack (chemistry known for slow degradation) plus a 69kWh NMC extended-range option; early owner/long-term-test data tracks ahead of the compact-EV average."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Strong initial demand (2024 European Car of the Year finalist) is offset in the Danish used market by fast-growing competition from cheaper Chinese compact EVs, pressuring 2-3 year residuals."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volvo EX30 review videos - YouTube",
+        "url": "https://www.youtube.com/results?search_query=Volvo+EX30+review"
+      },
+      {
+        "title": "Volvo EX30 discussion - Reddit",
+        "url": "https://www.reddit.com/search/?q=Volvo%20EX30"
+      }
+    ]
+  },
+  "volvo-ex40": {
+    "recalls": {
+      "count": 1,
+      "summary": "2024 recall shared across the CMA-platform EV family (XC40 Recharge/EX40/C40/EC40) for a software fault that could drain the 12V battery and cause loss of power-steering and brake-servo assist while driving; remedied via dealer/OTA software update."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 89,
+      "note": "Mature NMC pack in production since 2020 as the XC40 Recharge; real-world long-term-test and owner-forum data shows high-80s% retention at 100,000km."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Steady but unspectacular used demand in Denmark; the well-known nameplate helps liquidity, but values are pressured by the cheaper EX30 and newer rivals."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volvo EX40 review videos - YouTube",
+        "url": "https://www.youtube.com/results?search_query=Volvo+EX40+review"
+      },
+      {
+        "title": "Volvo EX40 discussion - Reddit",
+        "url": "https://www.reddit.com/search/?q=Volvo%20EX40"
+      }
+    ]
+  },
+  "volvo-ec40": {
+    "recalls": {
+      "count": 1,
+      "summary": "Shares the 2024 CMA-platform recall with EX40/XC40 Recharge/C40 for a 12V-battery software fault that could cause loss of power-steering/brake-servo assist; remedied via software update."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 89,
+      "note": "Same drivetrain/battery as EX40 (rebadged C40 Recharge); comparable high-80s% retention at 100,000km in long-term-test and owner data."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Coupe-SUV styling is a smaller niche in the Danish market than the conventional EX40 body style; low sales volume translates into weaker liquidity and residuals used-market."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volvo EC40 review videos - YouTube",
+        "url": "https://www.youtube.com/results?search_query=Volvo+EC40+review"
+      },
+      {
+        "title": "Volvo EC40 discussion - Reddit",
+        "url": "https://www.reddit.com/search/?q=Volvo%20EC40"
+      }
+    ]
+  },
+  "volvo-ex90": {
+    "recalls": {
+      "count": 1,
+      "summary": "2024 software fault affecting the safety restraint system, resolved via over-the-air update with no physical part replacement required."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 91,
+      "note": "106kWh CATL pack with active liquid thermal management shows strong retention in early long-term tests and fleet telemetry."
+    },
+    "resaleValue": {
+      "rating": "Strong",
+      "note": "Flagship positioning, Volvo's safety reputation, and 7-seat practicality support solid Danish residuals versus premium rivals like the EQE SUV."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volvo EX90 review videos - YouTube",
+        "url": "https://www.youtube.com/results?search_query=Volvo+EX90+review"
+      },
+      {
+        "title": "Volvo EX90 discussion - Reddit",
+        "url": "https://www.reddit.com/search/?q=Volvo%20EX90"
+      }
+    ]
+  },
+  "volvo-es90": {
+    "recalls": {
+      "count": 0,
+      "summary": "No recalls reported since Danish deliveries began; production only started September 2025, too recent for a substantial safety-defect track record."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 93,
+      "note": "Projected from the 800V architecture, CATL cells, and active thermal management rather than fleet data - the model has been on sale under a year, so no ES90-specific 100,000km data exists yet."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Too new to have an established used-market track record in Denmark; premium electric sedans have generally depreciated faster than SUVs locally, a headwind for future residuals."
+    },
+    "reviewLinks": [
+      {
+        "title": "Volvo ES90 review videos - YouTube",
+        "url": "https://www.youtube.com/results?search_query=Volvo+ES90+review"
+      },
+      {
+        "title": "Volvo ES90 discussion - Reddit",
+        "url": "https://www.reddit.com/search/?q=Volvo%20ES90"
+      }
+    ]
+  },
+  "audi-q4": {
+    "recalls": {
+      "count": 1,
+      "summary": "A 2022\u20132023 recall shared with VW Group MEB-platform siblings addressed a software fault that could cause a temporary loss of drive power; fixed via a software update."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 91,
+      "note": "Based on real-world long-term-test and fleet data from the shared VW Group MEB platform (also used in the VW ID.4/ID.5), which has generally shown roughly 9% capacity loss by 100,000 km with active liquid thermal management."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Holds value somewhat better than mainstream MEB siblings thanks to the Audi badge, but broad EV price cuts and fast tech turnover have kept used values under pressure in the Danish/European market."
+    },
+    "reviewLinks": [
+      {
+        "title": "Audi Q4 e-tron review - YouTube search",
+        "url": "https://www.youtube.com/results?search_query=Audi+Q4+e-tron+review"
+      },
+      {
+        "title": "Audi Q4 e-tron - Reddit search",
+        "url": "https://www.reddit.com/search/?q=Audi+Q4+e-tron"
+      }
+    ]
+  },
+  "audi-q6": {
+    "recalls": {
+      "count": 0,
+      "summary": "No confirmed recalls found as of September 2026; the Q6 e-tron only entered production in late 2023/2024 on Audi's new PPE platform, so it has limited service/recall history so far."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 94,
+      "note": "Too new for independent 100,000 km fleet data; this figure is a platform-based estimate reflecting the PPE architecture's 800V system, CATL NMC811 cells, and improved thermal management versus the older MEB platform \u2014 treat as provisional until real long-term owner data accumulates."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Strong initial reviews, but as a brand-new nameplate it has almost no used-market track record yet in Denmark; the wider premium-EV segment has seen fast depreciation, which is the main risk to residuals."
+    },
+    "reviewLinks": [
+      {
+        "title": "Audi Q6 e-tron review - YouTube search",
+        "url": "https://www.youtube.com/results?search_query=Audi+Q6+e-tron+review"
+      },
+      {
+        "title": "Audi Q6 e-tron - Reddit search",
+        "url": "https://www.reddit.com/search/?q=Audi+Q6+e-tron"
+      }
+    ]
+  },
+  "audi-a6": {
+    "recalls": {
+      "count": 0,
+      "summary": "No confirmed recalls found as of September 2026; the A6 e-tron is a new PPE-platform model that only reached Danish customers from 2025."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 94,
+      "note": "Shares its 800V PPE battery pack and electronics with the Q6 e-tron; no independent 100,000 km fleet data exists yet, so this is a platform-based estimate rather than a measured figure."
+    },
+    "resaleValue": {
+      "rating": "Average",
+      "note": "Too recently launched in Denmark for a real used-market track record; it competes with strong-residual rivals (BMW i5, Mercedes EQE) in a segment where premium EV sedans have generally depreciated faster than equivalent ICE cars."
+    },
+    "reviewLinks": [
+      {
+        "title": "Audi A6 e-tron review - YouTube search",
+        "url": "https://www.youtube.com/results?search_query=Audi+A6+e-tron+review"
+      },
+      {
+        "title": "Audi A6 e-tron - Reddit search",
+        "url": "https://www.reddit.com/search/?q=Audi+A6+e-tron"
+      }
+    ]
+  },
+  "audi-etron-gt": {
+    "recalls": {
+      "count": 1,
+      "summary": "A 2024 recall covered a potential high-voltage battery-cell fault shared with the closely related Porsche Taycan (same platform and sourced battery cells), addressed via inspection and, where needed, cell/module replacement."
+    },
+    "batteryDegradation": {
+      "estimatedRetentionAt100kKm": 90,
+      "note": "Real-world long-term tests of the closely related Porsche Taycan (same platform, liquid-cooled battery) have generally shown good retention thanks to sophisticated thermal management, though GT-model batteries see harder use given the car's performance focus."
+    },
+    "resaleValue": {
+      "rating": "Weak",
+      "note": "Performance EVs on this shared platform (e-tron GT and Taycan alike) have depreciated sharply in Europe as newer, cheaper, longer-range EVs arrived and list prices were cut \u2014 used values have fallen well behind typical Audi residuals."
+    },
+    "reviewLinks": [
+      {
+        "title": "Audi e-tron GT review - YouTube search",
+        "url": "https://www.youtube.com/results?search_query=Audi+e-tron+GT+review"
+      },
+      {
+        "title": "Audi e-tron GT - Reddit search",
+        "url": "https://www.reddit.com/search/?q=Audi+e-tron+GT"
       }
     ]
   }

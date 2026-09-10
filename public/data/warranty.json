@@ -1,60 +1,4 @@
 {
-  "toyota-bz4x": {
-    "vehicleWarrantyYears": 3,
-    "vehicleWarrantyKm": 100000,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 160000,
-    "freeServiceYears": 1,
-    "note": "Vehicle warranty extendable up to 10 years via Toyota Relax with annual dealer servicing."
-  },
-  "nissan-ariya": {
-    "vehicleWarrantyYears": 3,
-    "vehicleWarrantyKm": 100000,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 160000,
-    "freeServiceYears": 1,
-    "note": "Standard Nissan European vehicle and battery warranty terms."
-  },
-  "lexus-rz": {
-    "vehicleWarrantyYears": 3,
-    "vehicleWarrantyKm": 100000,
-    "batteryWarrantyYears": 10,
-    "batteryWarrantyKm": 1000000,
-    "freeServiceYears": 1,
-    "note": "Battery warranty extends up to 10 years/1,000,000 km via annual Lexus health-check inspection; otherwise defaults to 8 years/160,000 km."
-  },
-  "vw-id4": {
-    "vehicleWarrantyYears": 5,
-    "vehicleWarrantyKm": 150000,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 160000,
-    "freeServiceYears": 1,
-    "note": "Volkswagen Denmark's combined 5-year/150,000 km warranty (2-year factory + 3-year VW Denmark extension) applies to BEVs delivered from December 2024 onward; battery warranty separately covers 8 years/160,000 km against capacity loss below 70%."
-  },
-  "bmw-i4": {
-    "vehicleWarrantyYears": 2,
-    "vehicleWarrantyKm": 0,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 160000,
-    "freeServiceYears": 0,
-    "note": "2-year unlimited-mileage EU statutory minimum; km value of 0 denotes unlimited mileage."
-  },
-  "audi-q4": {
-    "vehicleWarrantyYears": 2,
-    "vehicleWarrantyKm": 0,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 160000,
-    "freeServiceYears": 0,
-    "note": "2-year unlimited-mileage EU statutory minimum; km value of 0 denotes unlimited mileage."
-  },
-  "porsche-taycan": {
-    "vehicleWarrantyYears": 2,
-    "vehicleWarrantyKm": 0,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 160000,
-    "freeServiceYears": 0,
-    "note": "2-year unlimited-mileage EU statutory minimum; km value of 0 denotes unlimited mileage."
-  },
   "hyundai-ioniq5": {
     "vehicleWarrantyYears": 5,
     "vehicleWarrantyKm": 0,
@@ -87,14 +31,6 @@
     "freeServiceYears": 3,
     "note": "Genesis bundles free scheduled service and valet/pickup for the first several years as part of its ownership program in Denmark."
   },
-  "byd-atto3": {
-    "vehicleWarrantyYears": 6,
-    "vehicleWarrantyKm": 150000,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 200000,
-    "freeServiceYears": 0,
-    "note": "Updated 2026-08 for the Atto 3 EVO facelift, which replaced the outgoing Atto 3 in Denmark: battery warranty km limit raised to 200,000km on BYD Denmark's official pricing page. BYD has separately announced a global extension to 250,000km (effective January 2026, applied retroactively to existing owners), but bydauto.dk had not yet reflected that figure as of this pass \u2014 worth reconfirming before treating 250,000km as the Danish figure."
-  },
   "mg-4": {
     "vehicleWarrantyYears": 7,
     "vehicleWarrantyKm": 150000,
@@ -119,22 +55,6 @@
     "freeServiceYears": 0,
     "note": "Polestar extended its factory vehicle warranty to 5 years/150,000 km effective October 2025 (up from 3 years); battery warranty remains 8 years/160,000 km."
   },
-  "tesla-model3": {
-    "vehicleWarrantyYears": 4,
-    "vehicleWarrantyKm": 80000,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 160000,
-    "freeServiceYears": 0,
-    "note": "Battery/drive-unit warranty km cap varies by trim (RWD vs Long Range); 160,000 km reflects the RWD figure."
-  },
-  "tesla-modely": {
-    "vehicleWarrantyYears": 4,
-    "vehicleWarrantyKm": 80000,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 192000,
-    "freeServiceYears": 0,
-    "note": "Battery/drive-unit warranty km cap varies by trim; 192,000 km reflects the Long Range/Performance figure."
-  },
   "ford-mache": {
     "vehicleWarrantyYears": 5,
     "vehicleWarrantyKm": 100000,
@@ -142,22 +62,6 @@
     "batteryWarrantyKm": 160000,
     "freeServiceYears": 0,
     "note": "Ford Denmark's combined 5-year/100,000 km warranty (2-year factory + automatic 3-year Ford Protect extension) applies to EVs registered from March 2025 onward."
-  },
-  "volvo-ex30": {
-    "vehicleWarrantyYears": 5,
-    "vehicleWarrantyKm": 200000,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 160000,
-    "freeServiceYears": 0,
-    "note": "Volvo's combined 5-year/200,000 km warranty (3-year factory + automatic 2-year extension) applies to cars registered from July 2025 onward; battery warranty remains 8 years/160,000 km."
-  },
-  "volvo-ex90": {
-    "vehicleWarrantyYears": 5,
-    "vehicleWarrantyKm": 200000,
-    "batteryWarrantyYears": 8,
-    "batteryWarrantyKm": 160000,
-    "freeServiceYears": 0,
-    "note": "Volvo's combined 5-year/200,000 km warranty (3-year factory + automatic 2-year extension) applies to cars registered from July 2025 onward; battery warranty remains 8 years/160,000 km."
   },
   "renault-megane": {
     "vehicleWarrantyYears": 5,
@@ -182,5 +86,301 @@
     "batteryWarrantyKm": 160000,
     "freeServiceYears": 0,
     "note": "Fiat's combined 5-year/150,000 km warranty (2-year factory + automatic 3-year Extended Warranty Premium) applies to cars sold from October 2025 onward. Battery warranty is tiered: 8 years/100,000 km on the smaller ~24 kWh pack, 8 years/160,000 km on the larger ~42 kWh pack; figure shown reflects the larger-battery trim."
+  },
+  "bmw-i4": {
+    "vehicleWarrantyYears": 2,
+    "vehicleWarrantyKm": 0,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "2-year unlimited-mileage EU statutory minimum; km value of 0 denotes unlimited mileage."
+  },
+  "byd-atto3": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 200000,
+    "freeServiceYears": 0,
+    "note": "Updated 2026-08 for the Atto 3 EVO facelift, which replaced the outgoing Atto 3 in Denmark: battery warranty km limit raised to 200,000km on BYD Denmark's official pricing page. BYD has separately announced a global extension to 250,000km (effective January 2026, applied retroactively to existing owners), but bydauto.dk had not yet reflected that figure as of this pass \u2014 worth reconfirming before treating 250,000km as the Danish figure."
+  },
+  "honda-eny1": {
+    "vehicleWarrantyYears": 3,
+    "vehicleWarrantyKm": 100000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 5,
+    "note": "Standard Honda DK vehicle warranty is 3yr/100,000km (plus separate 12yr anti-corrosion, 10yr underbody and 5yr exhaust component guarantees) with an 8yr/160,000km high-voltage battery warranty; as of the January 2026 Danish price list both trims are marketed with winter wheels and a 5-year service contract bundled into the headline price, and My Honda+ connected services are free for the first 3 years (then 40 kr/month) \u2014 the 5-year service figure reflects this current promotional bundle, not a fixed lifetime manufacturer term."
+  },
+  "mazda-6e": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Mazda's pan-European 6-year/150,000 km vehicle warranty and 8-year/160,000 km high-voltage battery warranty apply in Denmark; the battery warranty guarantees at least 70% capacity retention within that period, whichever limit is hit first. Free roadside assistance is bundled for the warranty term, but Mazda DK does not publish a separate free-scheduled-service plan for the 6e."
+  },
+  "mazda-cx-6e": {
+    "vehicleWarrantyYears": 6,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Same pan-European Mazda EV warranty terms as the 6e: 6 years/150,000 km on the vehicle and 8 years/160,000 km on the battery with a 70% capacity-retention guarantee; roadside assistance is included for the warranty term but no separate free-service plan is published for Denmark."
+  },
+  "subaru-solterra": {
+    "vehicleWarrantyYears": 3,
+    "vehicleWarrantyKm": 100000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Battery warranty guarantees at least 70% capacity retention; the 3yr/100,000km base warranty and 8yr/160,000km battery cover can be extended via the 'Subaru Safe' program up to 10 years/200,000km, but each 12-month/15,000km extension requires a paid service visit at an authorized Subaru workshop, not free servicing."
+  },
+  "subaru-e-outback": {
+    "vehicleWarrantyYears": 3,
+    "vehicleWarrantyKm": 100000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Battery warranty guarantees at least 70% capacity retention; as with Solterra, the 'Subaru Safe' program can extend cover to 10 years/200,000km but only via paid annual dealer service, not free servicing. e-Outback is covered by Subaru's newer MY2026 EV warranty terms introduced alongside this launch."
+  },
+  "lexus-rz": {
+    "vehicleWarrantyYears": 3,
+    "vehicleWarrantyKm": 100000,
+    "batteryWarrantyYears": 10,
+    "batteryWarrantyKm": 1000000,
+    "freeServiceYears": 1,
+    "note": "Base vehicle warranty is 3yr/100,000km, extendable to 10 years via the Lexus Relax service-activated program (annual dealer servicing required); EV battery warranty defaults to 8yr/160,000km against capacity falling below 70%, extending up to 10yr/1,000,000km via the same annual Lexus health-check/service program."
+  },
+  "lexus-es": {
+    "vehicleWarrantyYears": 3,
+    "vehicleWarrantyKm": 100000,
+    "batteryWarrantyYears": 10,
+    "batteryWarrantyKm": 1000000,
+    "freeServiceYears": 1,
+    "note": "Base vehicle warranty is 3yr/100,000km, extendable to 10 years via the Lexus Relax service-activated program (annual dealer servicing required); EV battery warranty defaults to 8yr/160,000km against capacity falling below 70%, extending up to 10yr/1,000,000km via the same annual Lexus health-check/service program (identical structure to the rest of the Danish Lexus EV range)."
+  },
+  "nissan-ariya": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 160000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "2026 facelift extended the total vehicle warranty to 5 years/160,000 km (3-year factory coverage plus a 2-year dealer-administered extension); battery is separately covered 8 years/160,000 km against excessive capacity loss. Free first-service inclusion is standard Nissan DK practice but not separately itemized in the facelift press materials."
+  },
+  "nissan-leaf": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "Standard third-generation Leaf warranty is 5 years/150,000 km on the vehicle plus a separate 8-year/160,000 km battery warranty against excessive capacity loss; free first-service inclusion follows typical Nissan DK new-car practice but was not separately itemized in launch materials."
+  },
+  "nissan-micra": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 100000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "5-year/100,000 km combined vehicle warranty (3-year factory coverage plus a 2-year extension activated via authorized Nissan service) plus a separate 8-year/160,000 km battery warranty against excessive capacity loss; free first-service inclusion follows typical Nissan DK new-car practice but was not separately itemized in launch materials."
+  },
+  "toyota-bz4x": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 100000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "5yr/100,000km vehicle warranty and 8yr/160,000km battery warranty (70% capacity floor) are Toyota Denmark's standard EV terms; both extend to 10 years/1,000,000km via the Toyota Relax program with annual dealer servicing and EV battery health checks."
+  },
+  "toyota-urban-cruiser": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 100000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "5yr/100,000km vehicle warranty and 8yr/160,000km battery warranty (70% capacity floor) are Toyota Denmark's standard EV terms; both extend to 10 years/1,000,000km via the Toyota Relax program with annual dealer servicing and EV battery health checks."
+  },
+  "toyota-chr-plus": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 100000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "5yr/100,000km vehicle warranty and 8yr/160,000km battery warranty (70% capacity floor) are Toyota Denmark's standard EV terms; both extend to 10 years/1,000,000km via the Toyota Relax / Battery Care program with annual dealer servicing and EV battery health checks."
+  },
+  "porsche-taycan": {
+    "vehicleWarrantyYears": 2,
+    "vehicleWarrantyKm": 0,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Porsche Denmark's standard new-car warranty is 2 years with unlimited mileage (EU statutory minimum); the high-voltage battery is separately covered 8 years/160,000km with a manufacturer-guaranteed 70% capacity floor, and no free scheduled servicing is bundled as standard."
+  },
+  "porsche-macan-electric": {
+    "vehicleWarrantyYears": 2,
+    "vehicleWarrantyKm": 0,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Porsche Denmark's standard new-car warranty is 2 years with unlimited mileage (EU statutory minimum); the high-voltage battery is separately covered 8 years/160,000km with a manufacturer-guaranteed 70% capacity floor, and no free scheduled servicing is bundled as standard."
+  },
+  "suzuki-e-vitara": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 100000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Terms per Suzuki's Nordic e VITARA specification (5yr/100,000km vehicle, 8yr/160,000km battery); suzuki.dk's own e-Vitara campaign page separately advertises a flat '6 years' warranty' without breaking out battery terms, so confirm the exact contracted figure with a Danish dealer. No published battery capacity-retention percentage threshold was found. No confirmed free-service plan; Suzuki DK's 'Clever Deal' launch campaign instead bundles a home charging box plus one year of charging subscription."
+  },
+  "vw-id4": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "Volkswagen Denmark's combined 5-year/150,000 km warranty (2-year EU factory + 3-year VW Denmark extension) applies to BEVs delivered from December 2024 onward; separate battery warranty covers 8 years/160,000 km against capacity loss below 70%."
+  },
+  "vw-id3": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "Same VW Denmark combined 5-year/150,000 km warranty policy applies brand-wide to BEVs delivered from December 2024 onward; battery warranty covers 8 years/160,000 km against capacity loss below 70%."
+  },
+  "vw-id5": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "Same VW Denmark combined 5-year/150,000 km warranty policy applies brand-wide to BEVs delivered from December 2024 onward; battery warranty covers 8 years/160,000 km against capacity loss below 70%."
+  },
+  "vw-id7": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "Same VW Denmark combined 5-year/150,000 km warranty policy applies brand-wide to BEVs delivered from December 2024 onward; battery warranty covers 8 years/160,000 km against capacity loss below 70%."
+  },
+  "vw-id7-tourer": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "Same VW Denmark combined 5-year/150,000 km warranty policy applies brand-wide to BEVs delivered from December 2024 onward; battery warranty covers 8 years/160,000 km against capacity loss below 70%."
+  },
+  "vw-id-buzz": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "Same VW Denmark combined 5-year/150,000 km warranty policy applies brand-wide to BEVs delivered from December 2024 onward; battery warranty covers 8 years/160,000 km against capacity loss below 70%."
+  },
+  "vw-id-cross": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "Same VW Denmark combined 5-year/150,000 km warranty policy applies brand-wide to BEVs delivered from December 2024 onward; battery warranty covers 8 years/160,000 km against capacity loss below 70%."
+  },
+  "vw-id-polo": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 1,
+    "note": "Same VW Denmark combined 5-year/150,000 km warranty policy applies brand-wide to BEVs delivered from December 2024 onward; battery warranty covers 8 years/160,000 km against capacity loss below 70%."
+  },
+  "tesla-model3": {
+    "vehicleWarrantyYears": 4,
+    "vehicleWarrantyKm": 80000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 192000,
+    "freeServiceYears": 0,
+    "note": "Vehicle warranty is a flat 4 years/80,000 km with no unlimited-mileage option in Denmark; the 8-year battery/drive-unit warranty's km cap varies by pack \u2014 160,000 km on the LFP 'Standard RWD' entry trim, 192,000 km on the NMC 'Premium Long Range' and 'Performance' trims."
+  },
+  "tesla-modely": {
+    "vehicleWarrantyYears": 4,
+    "vehicleWarrantyKm": 80000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 192000,
+    "freeServiceYears": 0,
+    "note": "Vehicle warranty is a flat 4 years/80,000 km with no unlimited-mileage option in Denmark; the 8-year battery/drive-unit warranty's km cap varies by pack \u2014 160,000 km on the LFP 'Standard RWD' entry trim, 192,000 km on the NMC 'Premium Long Range' and 'Performance' trims."
+  },
+  "volvo-ex30": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Combined 5-year/200,000km vehicle warranty (3-year factory + automatic 2-year extension) applies to cars registered from July 2025 onward; 8-year/160,000km battery warranty guarantees a minimum ~70% capacity retention."
+  },
+  "volvo-ex40": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Combined 5-year/200,000km vehicle warranty (3-year factory + automatic 2-year extension) applies to cars registered from July 2025 onward; 8-year/160,000km battery warranty guarantees a minimum ~70% capacity retention."
+  },
+  "volvo-ec40": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Combined 5-year/200,000km vehicle warranty (3-year factory + automatic 2-year extension) applies to cars registered from July 2025 onward; 8-year/160,000km battery warranty guarantees a minimum ~70% capacity retention."
+  },
+  "volvo-ex90": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Combined 5-year/200,000km vehicle warranty (3-year factory + automatic 2-year extension) applies to cars registered from July 2025 onward; 8-year/160,000km battery warranty guarantees a minimum ~70% capacity retention."
+  },
+  "volvo-es90": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 200000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Combined 5-year/200,000km vehicle warranty (3-year factory + automatic 2-year extension) applies to cars registered from July 2025 onward; 8-year/160,000km battery warranty guarantees a minimum ~70% capacity retention."
+  },
+  "audi-q4": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "The 5-year/150,000 km figure is a blended cover: 2 years EU-statutory manufacturer warranty plus a 3-year Audi Danmark dealer extension; the high-voltage battery is explicitly excluded from that blended warranty and instead carries Audi's separate 8-year/160,000 km battery warranty (guarantees at least 70% capacity retention). No free scheduled servicing is bundled with purchase; a paid service/repair agreement is offered alongside private leasing."
+  },
+  "audi-q6": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Same brand-wide Audi Danmark terms as other current e-tron models: 5-year/150,000 km blended vehicle warranty (2-year statutory + 3-year Audi Danmark extension) with the high-voltage battery covered separately for 8 years/160,000 km at a minimum 70% capacity guarantee. No free servicing included as standard."
+  },
+  "audi-a6": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Same brand-wide Audi Danmark terms as other current e-tron models: 5-year/150,000 km blended vehicle warranty (2-year statutory + 3-year Audi Danmark extension) with the high-voltage battery covered separately for 8 years/160,000 km at a minimum 70% capacity guarantee. No free servicing included as standard."
+  },
+  "audi-etron-gt": {
+    "vehicleWarrantyYears": 5,
+    "vehicleWarrantyKm": 150000,
+    "batteryWarrantyYears": 8,
+    "batteryWarrantyKm": 160000,
+    "freeServiceYears": 0,
+    "note": "Same brand-wide Audi Danmark terms as other current e-tron models: 5-year/150,000 km blended vehicle warranty (2-year statutory + 3-year Audi Danmark extension) with the high-voltage battery covered separately for 8 years/160,000 km at a minimum 70% capacity guarantee. No free servicing included as standard."
   }
 }

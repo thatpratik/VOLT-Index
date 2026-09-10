@@ -1,67 +1,354 @@
 [
   {
-    "id": "toyota-bz4x",
-    "brand": "Toyota",
-    "model": "bZ4X",
-    "country": "Japan",
-    "basePrice": 325000,
+    "id": "volvo-ec40",
+    "brand": "Volvo",
+    "model": "EC40",
+    "country": "Belgium",
+    "basePrice": 351200,
     "range": {
-      "min": 444,
-      "max": 559
+      "min": 479,
+      "max": 578
     },
     "features": [
       "Adaptive Cruise Control",
       "Heated Seats",
-      "Advanced Security Suite"
-    ]
-  },
-  {
-    "id": "nissan-ariya",
-    "brand": "Nissan",
-    "model": "Ariya",
-    "country": "Japan",
-    "basePrice": 352000,
-    "range": {
-      "min": 380,
-      "max": 533
-    },
-    "features": [
-      "Adaptive Cruise Control",
-      "Head-Up Display",
+      "Advanced Security Suite",
+      "Sunroof",
       "Premium Sound System"
     ]
   },
   {
-    "id": "lexus-rz",
-    "brand": "Lexus",
-    "model": "RZ",
-    "country": "Japan",
-    "basePrice": 553000,
+    "id": "volvo-ex30",
+    "brand": "Volvo",
+    "model": "EX30",
+    "country": "Belgium",
+    "basePrice": 244900,
     "range": {
-      "min": 440,
-      "max": 559
+      "min": 344,
+      "max": 480
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Heated Seats",
+      "Advanced Security Suite",
+      "Sunroof",
+      "Premium Sound System"
+    ]
+  },
+  {
+    "id": "volvo-ex40",
+    "brand": "Volvo",
+    "model": "EX40",
+    "country": "Belgium",
+    "basePrice": 351200,
+    "range": {
+      "min": 476,
+      "max": 573
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Heated Seats",
+      "Advanced Security Suite",
+      "Sunroof",
+      "Premium Sound System"
+    ]
+  },
+  {
+    "id": "byd-atto3",
+    "brand": "BYD",
+    "model": "Atto 3 EVO",
+    "country": "China",
+    "basePrice": 268000,
+    "range": {
+      "min": 470,
+      "max": 510
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Heated Seats"
+    ]
+  },
+  {
+    "id": "honda-eny1",
+    "brand": "Honda",
+    "model": "e:Ny1",
+    "country": "China",
+    "basePrice": 229900,
+    "range": {
+      "min": 412,
+      "max": 412
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "mg-4",
+    "brand": "MG",
+    "model": "MG4",
+    "country": "China",
+    "basePrice": 217000,
+    "range": {
+      "min": 350,
+      "max": 450
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Heated Seats"
+    ]
+  },
+  {
+    "id": "mazda-6e",
+    "brand": "Mazda",
+    "model": "6e",
+    "country": "China",
+    "basePrice": 299990,
+    "range": {
+      "min": 479,
+      "max": 552
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "mazda-cx-6e",
+    "brand": "Mazda",
+    "model": "CX-6e",
+    "country": "China",
+    "basePrice": 329990,
+    "range": {
+      "min": 468,
+      "max": 484
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "polestar-2",
+    "brand": "Polestar",
+    "model": "2",
+    "country": "China",
+    "basePrice": 415000,
+    "range": {
+      "min": 500,
+      "max": 655
     },
     "features": [
       "Adaptive Cruise Control",
       "Head-Up Display",
       "Sunroof",
-      "Advanced Security Suite",
       "Premium Sound System"
     ]
   },
   {
-    "id": "vw-id4",
-    "brand": "Volkswagen",
-    "model": "ID.4",
-    "country": "Germany",
-    "basePrice": 357000,
+    "id": "tesla-model3",
+    "brand": "Tesla",
+    "model": "Model 3",
+    "country": "China",
+    "basePrice": 269990,
     "range": {
-      "min": 400,
-      "max": 558
+      "min": 534,
+      "max": 750
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "volvo-es90",
+    "brand": "Volvo",
+    "model": "ES90",
+    "country": "China",
+    "basePrice": 618000,
+    "range": {
+      "min": 640,
+      "max": 686
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Head-Up Display",
+      "Sunroof",
+      "Premium Sound System",
+      "Advanced Security Suite",
+      "Heated Seats"
+    ]
+  },
+  {
+    "id": "volvo-ex90",
+    "brand": "Volvo",
+    "model": "EX90",
+    "country": "China",
+    "basePrice": 710000,
+    "range": {
+      "min": 570,
+      "max": 622
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Head-Up Display",
+      "Sunroof",
+      "Premium Sound System",
+      "Advanced Security Suite",
+      "Heated Seats"
+    ]
+  },
+  {
+    "id": "xpeng-g6",
+    "brand": "XPeng",
+    "model": "G6",
+    "country": "China",
+    "basePrice": 369000,
+    "range": {
+      "min": 435,
+      "max": 570
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Head-Up Display",
+      "Advanced Security Suite"
+    ]
+  },
+  {
+    "id": "nissan-micra",
+    "brand": "Nissan",
+    "model": "Micra",
+    "country": "France",
+    "basePrice": 189900,
+    "range": {
+      "min": 316,
+      "max": 415
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Premium Sound System"
+    ]
+  },
+  {
+    "id": "peugeot-e2008",
+    "brand": "Peugeot",
+    "model": "e-2008",
+    "country": "France",
+    "basePrice": 235000,
+    "range": {
+      "min": 345,
+      "max": 406
+    },
+    "features": [
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System"
+    ]
+  },
+  {
+    "id": "renault-megane",
+    "brand": "Renault",
+    "model": "Megane E-Tech",
+    "country": "France",
+    "basePrice": 260000,
+    "range": {
+      "min": 300,
+      "max": 500
     },
     "features": [
       "Adaptive Cruise Control",
       "Heated Seats"
+    ]
+  },
+  {
+    "id": "audi-a6",
+    "brand": "Audi",
+    "model": "A6 e-tron",
+    "country": "Germany",
+    "basePrice": 519990,
+    "range": {
+      "min": 614,
+      "max": 750
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "audi-q4",
+    "brand": "Audi",
+    "model": "Q4 e-tron",
+    "country": "Germany",
+    "basePrice": 364990,
+    "range": {
+      "min": 430,
+      "max": 565
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "audi-q6",
+    "brand": "Audi",
+    "model": "Q6 e-tron",
+    "country": "Germany",
+    "basePrice": 519990,
+    "range": {
+      "min": 524,
+      "max": 638
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "audi-etron-gt",
+    "brand": "Audi",
+    "model": "e-tron GT",
+    "country": "Germany",
+    "basePrice": 1189990,
+    "range": {
+      "min": 591,
+      "max": 619
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
     ]
   },
   {
@@ -82,19 +369,22 @@
     ]
   },
   {
-    "id": "audi-q4",
-    "brand": "Audi",
-    "model": "Q4 e-tron",
+    "id": "porsche-macan-electric",
+    "brand": "Porsche",
+    "model": "Macan Electric",
     "country": "Germany",
-    "basePrice": 429000,
+    "basePrice": 729900,
     "range": {
-      "min": 430,
-      "max": 565
+      "min": 524,
+      "max": 642
     },
     "features": [
       "Adaptive Cruise Control",
+      "Advanced Security Suite",
       "Head-Up Display",
-      "Advanced Security Suite"
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
     ]
   },
   {
@@ -102,10 +392,322 @@
     "brand": "Porsche",
     "model": "Taycan",
     "country": "Germany",
-    "basePrice": 930000,
+    "basePrice": 929900,
     "range": {
-      "min": 597,
-      "max": 700
+      "min": 490,
+      "max": 638
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "tesla-modely",
+    "brand": "Tesla",
+    "model": "Model Y",
+    "country": "Germany",
+    "basePrice": 304990,
+    "range": {
+      "min": 534,
+      "max": 622
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "vw-id-buzz",
+    "brand": "Volkswagen",
+    "model": "ID. Buzz",
+    "country": "Germany",
+    "basePrice": 349995,
+    "range": {
+      "min": 355,
+      "max": 473
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "vw-id3",
+    "brand": "Volkswagen",
+    "model": "ID.3",
+    "country": "Germany",
+    "basePrice": 249995,
+    "range": {
+      "min": 412,
+      "max": 626
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "vw-id4",
+    "brand": "Volkswagen",
+    "model": "ID.4",
+    "country": "Germany",
+    "basePrice": 339995,
+    "range": {
+      "min": 519,
+      "max": 561
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "vw-id5",
+    "brand": "Volkswagen",
+    "model": "ID.5",
+    "country": "Germany",
+    "basePrice": 384995,
+    "range": {
+      "min": 525,
+      "max": 563
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "vw-id7",
+    "brand": "Volkswagen",
+    "model": "ID.7",
+    "country": "Germany",
+    "basePrice": 369995,
+    "range": {
+      "min": 611,
+      "max": 699
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "vw-id7-tourer",
+    "brand": "Volkswagen",
+    "model": "ID.7 Tourer",
+    "country": "Germany",
+    "basePrice": 409995,
+    "range": {
+      "min": 598,
+      "max": 698
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "suzuki-e-vitara",
+    "brand": "Suzuki",
+    "model": "e-Vitara",
+    "country": "India",
+    "basePrice": 229990,
+    "range": {
+      "min": 344,
+      "max": 426
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "toyota-urban-cruiser",
+    "brand": "Toyota",
+    "model": "Urban Cruiser Electric",
+    "country": "India",
+    "basePrice": 234990,
+    "range": {
+      "min": 344,
+      "max": 426
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Heated Seats",
+      "Advanced Security Suite",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "fiat-500e",
+    "brand": "Fiat",
+    "model": "500e",
+    "country": "Italy",
+    "basePrice": 236000,
+    "range": {
+      "min": 190,
+      "max": 320
+    },
+    "features": [
+      "Heated Seats",
+      "Premium Sound System"
+    ]
+  },
+  {
+    "id": "lexus-es",
+    "brand": "Lexus",
+    "model": "ES",
+    "country": "Japan",
+    "basePrice": 459500,
+    "range": {
+      "min": 457,
+      "max": 581
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "lexus-rz",
+    "brand": "Lexus",
+    "model": "RZ",
+    "country": "Japan",
+    "basePrice": 399500,
+    "range": {
+      "min": 457,
+      "max": 559
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "nissan-ariya",
+    "brand": "Nissan",
+    "model": "Ariya",
+    "country": "Japan",
+    "basePrice": 299900,
+    "range": {
+      "min": 402,
+      "max": 535
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "subaru-solterra",
+    "brand": "Subaru",
+    "model": "Solterra",
+    "country": "Japan",
+    "basePrice": 334900,
+    "range": {
+      "min": 471,
+      "max": 511
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Head-Up Display",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "subaru-e-outback",
+    "brand": "Subaru",
+    "model": "e-Outback",
+    "country": "Japan",
+    "basePrice": 369900,
+    "range": {
+      "min": 477,
+      "max": 526
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "toyota-bz4x",
+    "brand": "Toyota",
+    "model": "bZ4X",
+    "country": "Japan",
+    "basePrice": 299990,
+    "range": {
+      "min": 444,
+      "max": 591
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Heated Seats",
+      "Advanced Security Suite",
+      "Premium Sound System",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "genesis-gv60",
+    "brand": "Genesis",
+    "model": "GV60",
+    "country": "South Korea",
+    "basePrice": 503000,
+    "range": {
+      "min": 400,
+      "max": 470
     },
     "features": [
       "Adaptive Cruise Control",
@@ -163,117 +765,56 @@
     ]
   },
   {
-    "id": "genesis-gv60",
-    "brand": "Genesis",
-    "model": "GV60",
-    "country": "South Korea",
-    "basePrice": 503000,
+    "id": "vw-id-cross",
+    "brand": "Volkswagen",
+    "model": "ID. Cross",
+    "country": "Spain",
+    "basePrice": 209995,
     "range": {
-      "min": 400,
-      "max": 470
+      "min": 313,
+      "max": 426
     },
     "features": [
       "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "vw-id-polo",
+    "brand": "Volkswagen",
+    "model": "ID. Polo",
+    "country": "Spain",
+    "basePrice": 189995,
+    "range": {
+      "min": 315,
+      "max": 454
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
+      "Heated Seats",
+      "Sunroof"
+    ]
+  },
+  {
+    "id": "toyota-chr-plus",
+    "brand": "Toyota",
+    "model": "C-HR+",
+    "country": "Turkey",
+    "basePrice": 299990,
+    "range": {
+      "min": 501,
+      "max": 609
+    },
+    "features": [
+      "Adaptive Cruise Control",
+      "Advanced Security Suite",
       "Head-Up Display",
-      "Sunroof",
+      "Heated Seats",
       "Premium Sound System",
-      "Advanced Security Suite"
-    ]
-  },
-  {
-    "id": "byd-atto3",
-    "brand": "BYD",
-    "model": "Atto 3 EVO",
-    "country": "China",
-    "basePrice": 268000,
-    "range": {
-      "min": 470,
-      "max": 510
-    },
-    "features": [
-      "Adaptive Cruise Control",
-      "Heated Seats"
-    ]
-  },
-  {
-    "id": "mg-4",
-    "brand": "MG",
-    "model": "MG4",
-    "country": "China",
-    "basePrice": 217000,
-    "range": {
-      "min": 350,
-      "max": 450
-    },
-    "features": [
-      "Adaptive Cruise Control",
-      "Heated Seats"
-    ]
-  },
-  {
-    "id": "xpeng-g6",
-    "brand": "XPeng",
-    "model": "G6",
-    "country": "China",
-    "basePrice": 369000,
-    "range": {
-      "min": 435,
-      "max": 570
-    },
-    "features": [
-      "Adaptive Cruise Control",
-      "Head-Up Display",
-      "Advanced Security Suite"
-    ]
-  },
-  {
-    "id": "polestar-2",
-    "brand": "Polestar",
-    "model": "2",
-    "country": "China",
-    "basePrice": 415000,
-    "range": {
-      "min": 500,
-      "max": 655
-    },
-    "features": [
-      "Adaptive Cruise Control",
-      "Head-Up Display",
-      "Sunroof",
-      "Premium Sound System"
-    ]
-  },
-  {
-    "id": "tesla-model3",
-    "brand": "Tesla",
-    "model": "Model 3",
-    "country": "USA",
-    "basePrice": 350000,
-    "range": {
-      "min": 513,
-      "max": 750
-    },
-    "features": [
-      "Adaptive Cruise Control",
-      "Premium Sound System",
-      "Advanced Security Suite"
-    ]
-  },
-  {
-    "id": "tesla-modely",
-    "brand": "Tesla",
-    "model": "Model Y",
-    "country": "USA",
-    "basePrice": 383000,
-    "range": {
-      "min": 455,
-      "max": 629
-    },
-    "features": [
-      "Adaptive Cruise Control",
-      "Sunroof",
-      "Premium Sound System",
-      "Advanced Security Suite"
+      "Sunroof"
     ]
   },
   {
@@ -293,83 +834,22 @@
     ]
   },
   {
-    "id": "volvo-ex30",
-    "brand": "Volvo",
-    "model": "EX30",
-    "country": "Sweden",
-    "basePrice": 335000,
+    "id": "nissan-leaf",
+    "brand": "Nissan",
+    "model": "Leaf",
+    "country": "United Kingdom",
+    "basePrice": 249900,
     "range": {
-      "min": 344,
-      "max": 480
-    },
-    "features": [
-      "Adaptive Cruise Control",
-      "Heated Seats",
-      "Advanced Security Suite"
-    ]
-  },
-  {
-    "id": "volvo-ex90",
-    "brand": "Volvo",
-    "model": "EX90",
-    "country": "Sweden",
-    "basePrice": 710000,
-    "range": {
-      "min": 570,
+      "min": 445,
       "max": 622
     },
     "features": [
       "Adaptive Cruise Control",
+      "Advanced Security Suite",
       "Head-Up Display",
-      "Sunroof",
+      "Heated Seats",
       "Premium Sound System",
-      "Advanced Security Suite"
-    ]
-  },
-  {
-    "id": "renault-megane",
-    "brand": "Renault",
-    "model": "Megane E-Tech",
-    "country": "France",
-    "basePrice": 260000,
-    "range": {
-      "min": 300,
-      "max": 500
-    },
-    "features": [
-      "Adaptive Cruise Control",
-      "Heated Seats"
-    ]
-  },
-  {
-    "id": "peugeot-e2008",
-    "brand": "Peugeot",
-    "model": "e-2008",
-    "country": "France",
-    "basePrice": 235000,
-    "range": {
-      "min": 345,
-      "max": 406
-    },
-    "features": [
-      "Head-Up Display",
-      "Heated Seats",
-      "Premium Sound System"
-    ]
-  },
-  {
-    "id": "fiat-500e",
-    "brand": "Fiat",
-    "model": "500e",
-    "country": "Italy",
-    "basePrice": 236000,
-    "range": {
-      "min": 190,
-      "max": 320
-    },
-    "features": [
-      "Heated Seats",
-      "Premium Sound System"
+      "Sunroof"
     ]
   }
 ]

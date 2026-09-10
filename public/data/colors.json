@@ -1,148 +1,4 @@
 {
-  "toyota-bz4x": [
-    {
-      "name": "Frost White",
-      "hex": "#f2f3f0",
-      "priceDelta": 0
-    },
-    {
-      "name": "Ash Grey",
-      "hex": "#8b8f92",
-      "priceDelta": 4500
-    },
-    {
-      "name": "Ink Black",
-      "hex": "#1a1a1c",
-      "priceDelta": 4500
-    },
-    {
-      "name": "Cobalt Blue",
-      "hex": "#1f3a63",
-      "priceDelta": 6000
-    }
-  ],
-  "nissan-ariya": [
-    {
-      "name": "Pearl White",
-      "hex": "#f4f3ee",
-      "priceDelta": 0
-    },
-    {
-      "name": "Diamond Black",
-      "hex": "#15161a",
-      "priceDelta": 5000
-    },
-    {
-      "name": "Akatsuki Copper",
-      "hex": "#8a3a2b",
-      "priceDelta": 6500
-    }
-  ],
-  "lexus-rz": [
-    {
-      "name": "Sonic White",
-      "hex": "#f1f1ee",
-      "priceDelta": 0
-    },
-    {
-      "name": "Sonic Chrome",
-      "hex": "#c9cbcc",
-      "priceDelta": 8500
-    },
-    {
-      "name": "Graphite Black",
-      "hex": "#191a1c",
-      "priceDelta": 5000
-    }
-  ],
-  "vw-id4": [
-    {
-      "name": "Candy White",
-      "hex": "#f1f2ee",
-      "priceDelta": 0
-    },
-    {
-      "name": "Manganese Grey",
-      "hex": "#6d6f70",
-      "priceDelta": 4200
-    },
-    {
-      "name": "Kings Red",
-      "hex": "#7c2029",
-      "priceDelta": 4200
-    },
-    {
-      "name": "Starlight Blue",
-      "hex": "#233752",
-      "priceDelta": 4200
-    }
-  ],
-  "bmw-i4": [
-    {
-      "name": "Alpine White",
-      "hex": "#f2f2ef",
-      "priceDelta": 0
-    },
-    {
-      "name": "Black Sapphire",
-      "hex": "#191a1d",
-      "priceDelta": 5500
-    },
-    {
-      "name": "Portimao Blue",
-      "hex": "#1c3a6b",
-      "priceDelta": 7000
-    },
-    {
-      "name": "Frozen Grey",
-      "hex": "#87888a",
-      "priceDelta": 8000
-    }
-  ],
-  "audi-q4": [
-    {
-      "name": "Glacier White",
-      "hex": "#f0f1ee",
-      "priceDelta": 0
-    },
-    {
-      "name": "Mythos Black",
-      "hex": "#181819",
-      "priceDelta": 5000
-    },
-    {
-      "name": "Ultra Blue",
-      "hex": "#1f4a72",
-      "priceDelta": 7500
-    },
-    {
-      "name": "Tango Red",
-      "hex": "#7d2027",
-      "priceDelta": 6000
-    }
-  ],
-  "porsche-taycan": [
-    {
-      "name": "Carrara White",
-      "hex": "#f2f2ef",
-      "priceDelta": 0
-    },
-    {
-      "name": "Jet Black",
-      "hex": "#141416",
-      "priceDelta": 6000
-    },
-    {
-      "name": "Frozen Blue",
-      "hex": "#4a5f68",
-      "priceDelta": 9500
-    },
-    {
-      "name": "Cherry Metallic",
-      "hex": "#7a1f2a",
-      "priceDelta": 9500
-    }
-  ],
   "hyundai-ioniq5": [
     {
       "name": "Atlas White",
@@ -226,28 +82,6 @@
       "priceDelta": 7500
     }
   ],
-  "byd-atto3": [
-    {
-      "name": "Ski White",
-      "hex": "#f1f2ee",
-      "priceDelta": 0
-    },
-    {
-      "name": "Parkour Grey",
-      "hex": "#77787b",
-      "priceDelta": 3500
-    },
-    {
-      "name": "Surf Blue",
-      "hex": "#233c5c",
-      "priceDelta": 5000
-    },
-    {
-      "name": "Boulder Grey",
-      "hex": "#57585b",
-      "priceDelta": 3500
-    }
-  ],
   "mg-4": [
     {
       "name": "Dover White",
@@ -309,60 +143,6 @@
       "priceDelta": 4000
     }
   ],
-  "tesla-model3": [
-    {
-      "name": "Pearl White",
-      "hex": "#f2f2ee",
-      "priceDelta": 0
-    },
-    {
-      "name": "Solid Black",
-      "hex": "#171819",
-      "priceDelta": 0
-    },
-    {
-      "name": "Deep Blue Metallic",
-      "hex": "#1f2f4a",
-      "priceDelta": 6900
-    },
-    {
-      "name": "Stealth Grey",
-      "hex": "#4f5153",
-      "priceDelta": 6900
-    },
-    {
-      "name": "Ultra Red",
-      "hex": "#7f1f24",
-      "priceDelta": 12900
-    }
-  ],
-  "tesla-modely": [
-    {
-      "name": "Pearl White",
-      "hex": "#f2f2ee",
-      "priceDelta": 0
-    },
-    {
-      "name": "Solid Black",
-      "hex": "#171819",
-      "priceDelta": 0
-    },
-    {
-      "name": "Deep Blue Metallic",
-      "hex": "#1f2f4a",
-      "priceDelta": 6900
-    },
-    {
-      "name": "Stealth Grey",
-      "hex": "#4f5153",
-      "priceDelta": 6900
-    },
-    {
-      "name": "Ultra Red",
-      "hex": "#7f1f24",
-      "priceDelta": 12900
-    }
-  ],
   "ford-mache": [
     {
       "name": "Star White",
@@ -383,50 +163,6 @@
       "name": "Grabber Blue",
       "hex": "#1f4a8a",
       "priceDelta": 6500
-    }
-  ],
-  "volvo-ex30": [
-    {
-      "name": "Ice White",
-      "hex": "#f1f2ee",
-      "priceDelta": 0
-    },
-    {
-      "name": "Onyx Black",
-      "hex": "#17181a",
-      "priceDelta": 5500
-    },
-    {
-      "name": "Cloud Blue",
-      "hex": "#5c7385",
-      "priceDelta": 5500
-    },
-    {
-      "name": "Crystal White Pearl",
-      "hex": "#eceae6",
-      "priceDelta": 8000
-    }
-  ],
-  "volvo-ex90": [
-    {
-      "name": "Ice White",
-      "hex": "#f1f2ee",
-      "priceDelta": 0
-    },
-    {
-      "name": "Onyx Black",
-      "hex": "#17181a",
-      "priceDelta": 6000
-    },
-    {
-      "name": "Cloud Blue",
-      "hex": "#5c7385",
-      "priceDelta": 6000
-    },
-    {
-      "name": "Crystal White Pearl",
-      "hex": "#eceae6",
-      "priceDelta": 9000
     }
   ],
   "renault-megane": [
@@ -493,6 +229,1110 @@
       "name": "Celestial Blue",
       "hex": "#3a5a8a",
       "priceDelta": 3500
+    }
+  ],
+  "bmw-i4": [
+    {
+      "name": "Alpine White",
+      "hex": "#f2f2ef",
+      "priceDelta": 0
+    },
+    {
+      "name": "Black Sapphire",
+      "hex": "#191a1d",
+      "priceDelta": 5500
+    },
+    {
+      "name": "Portimao Blue",
+      "hex": "#1c3a6b",
+      "priceDelta": 7000
+    },
+    {
+      "name": "Frozen Grey",
+      "hex": "#87888a",
+      "priceDelta": 8000
+    }
+  ],
+  "byd-atto3": [
+    {
+      "name": "Ski White",
+      "hex": "#f1f2ee",
+      "priceDelta": 0
+    },
+    {
+      "name": "Parkour Grey",
+      "hex": "#77787b",
+      "priceDelta": 3500
+    },
+    {
+      "name": "Surf Blue",
+      "hex": "#233c5c",
+      "priceDelta": 5000
+    },
+    {
+      "name": "Boulder Grey",
+      "hex": "#57585b",
+      "priceDelta": 3500
+    }
+  ],
+  "honda-eny1": [
+    {
+      "name": "Crystal Black Pearl",
+      "hex": "#0A0A0C",
+      "priceDelta": 5000
+    },
+    {
+      "name": "Urban Grey Pearl",
+      "hex": "#6E7075",
+      "priceDelta": 5000
+    },
+    {
+      "name": "Platinum White Pearl",
+      "hex": "#F2F1EC",
+      "priceDelta": 5000
+    },
+    {
+      "name": "Obsidian Blue Pearl",
+      "hex": "#16264A",
+      "priceDelta": 5000
+    },
+    {
+      "name": "Aqua Topaz Metallic",
+      "hex": "#2E9C97",
+      "priceDelta": 0
+    }
+  ],
+  "mazda-6e": [
+    {
+      "name": "Crystal White Pearl",
+      "hex": "#F1F1EE",
+      "priceDelta": 0
+    },
+    {
+      "name": "Jet Black Mica",
+      "hex": "#0A0A0C",
+      "priceDelta": 10000
+    },
+    {
+      "name": "Deep Crystal Blue",
+      "hex": "#1C3556",
+      "priceDelta": 10000
+    },
+    {
+      "name": "Aero Grey Metallic",
+      "hex": "#8A8B87",
+      "priceDelta": 10000
+    },
+    {
+      "name": "Machine Grey Metallic",
+      "hex": "#54565A",
+      "priceDelta": 11000
+    },
+    {
+      "name": "Polymetal Grey Metallic",
+      "hex": "#8C8D8A",
+      "priceDelta": 11000
+    },
+    {
+      "name": "Soul Red Crystal",
+      "hex": "#8C1B2B",
+      "priceDelta": 12000
+    },
+    {
+      "name": "Melting Copper Metallic",
+      "hex": "#8A4A34",
+      "priceDelta": 12000
+    }
+  ],
+  "mazda-cx-6e": [
+    {
+      "name": "Crystal White Pearl Mica",
+      "hex": "#F1F1EE",
+      "priceDelta": 0
+    },
+    {
+      "name": "Jet Black Mica",
+      "hex": "#0A0A0C",
+      "priceDelta": 10000
+    },
+    {
+      "name": "Machine Grey Metallic",
+      "hex": "#54565A",
+      "priceDelta": 10000
+    },
+    {
+      "name": "Aero Grey Metallic",
+      "hex": "#8A8B87",
+      "priceDelta": 10000
+    },
+    {
+      "name": "Air Stream Blue Metallic",
+      "hex": "#4C7291",
+      "priceDelta": 10000
+    },
+    {
+      "name": "Soul Red Crystal Metallic",
+      "hex": "#8C1B2B",
+      "priceDelta": 12000
+    },
+    {
+      "name": "Nightfall Violet Mica",
+      "hex": "#2B1B33",
+      "priceDelta": 12000
+    }
+  ],
+  "subaru-solterra": [
+    {
+      "name": "Platinum White Pearl Mica",
+      "hex": "#F2F0EB",
+      "priceDelta": 8900
+    },
+    {
+      "name": "Attitude Black Mica",
+      "hex": "#1A1A1A",
+      "priceDelta": 8900
+    },
+    {
+      "name": "Dark Blue Mica",
+      "hex": "#1C2B48",
+      "priceDelta": 8900
+    },
+    {
+      "name": "Emotional Red",
+      "hex": "#9B1B23",
+      "priceDelta": 8900
+    },
+    {
+      "name": "Harbor Mist Grey Pearl",
+      "hex": "#8C8F92",
+      "priceDelta": 8900
+    },
+    {
+      "name": "Precious Metal",
+      "hex": "#726B5E",
+      "priceDelta": 8900
+    },
+    {
+      "name": "2-Tone Harbor Mist Grey Pearl / Black Roof",
+      "hex": "#8C8F92",
+      "priceDelta": 20000
+    },
+    {
+      "name": "2-Tone Platinum White Pearl / Attitude Black Roof",
+      "hex": "#F2F0EB",
+      "priceDelta": 20000
+    }
+  ],
+  "subaru-e-outback": [
+    {
+      "name": "Crystal White Pearl",
+      "hex": "#F0F0EA",
+      "priceDelta": 0
+    },
+    {
+      "name": "Crystal Black Silica",
+      "hex": "#1C1C1C",
+      "priceDelta": 8900
+    },
+    {
+      "name": "Magnetite Grey Metallic",
+      "hex": "#4C4C4E",
+      "priceDelta": 8900
+    },
+    {
+      "name": "Sapphire Blue Pearl",
+      "hex": "#1B3A57",
+      "priceDelta": 8900
+    },
+    {
+      "name": "Daybreak Blue Pearl",
+      "hex": "#4A6FA5",
+      "priceDelta": 8900
+    },
+    {
+      "name": "Brilliant Bronze Metallic",
+      "hex": "#8B6F47",
+      "priceDelta": 9900
+    }
+  ],
+  "lexus-rz": [
+    {
+      "name": "Sonic Platinum",
+      "hex": "#d6d7d5",
+      "priceDelta": 0
+    },
+    {
+      "name": "Sonic Grey",
+      "hex": "#6d6f71",
+      "priceDelta": 11500
+    },
+    {
+      "name": "Aether",
+      "hex": "#a7b2ba",
+      "priceDelta": 11500
+    },
+    {
+      "name": "Graphite Black",
+      "hex": "#1c1c1e",
+      "priceDelta": 11500
+    },
+    {
+      "name": "Neutrino Grey",
+      "hex": "#a9a7a3",
+      "priceDelta": 11500
+    },
+    {
+      "name": "Frozen White",
+      "hex": "#f1f0ec",
+      "priceDelta": 17500
+    },
+    {
+      "name": "Sonic Copper",
+      "hex": "#8a4b33",
+      "priceDelta": 17500
+    }
+  ],
+  "lexus-es": [
+    {
+      "name": "Sonic Platinum",
+      "hex": "#d6d7d5",
+      "priceDelta": 0
+    },
+    {
+      "name": "F White",
+      "hex": "#f0efe9",
+      "priceDelta": 9500
+    },
+    {
+      "name": "Graphite Black",
+      "hex": "#1c1c1e",
+      "priceDelta": 14500
+    },
+    {
+      "name": "Skylight Blue",
+      "hex": "#5b7c96",
+      "priceDelta": 14500
+    },
+    {
+      "name": "Sonic Titanium",
+      "hex": "#8a8c8e",
+      "priceDelta": 14500
+    },
+    {
+      "name": "Sonic Grey",
+      "hex": "#6d6f71",
+      "priceDelta": 14500
+    },
+    {
+      "name": "Sonic Copper",
+      "hex": "#8a4b33",
+      "priceDelta": 19500
+    }
+  ],
+  "nissan-ariya": [
+    {
+      "name": "Ceramic Grey",
+      "hex": "#8d8f92",
+      "priceDelta": 0
+    },
+    {
+      "name": "Gun Metallic",
+      "hex": "#54595c",
+      "priceDelta": 8000
+    },
+    {
+      "name": "Pearl White",
+      "hex": "#f4f3ee",
+      "priceDelta": 11000
+    },
+    {
+      "name": "Akatsuki Copper (2-tone, black roof)",
+      "hex": "#8a3a2b",
+      "priceDelta": 12000
+    },
+    {
+      "name": "Plasma Green (2-tone, black roof)",
+      "hex": "#1f4d3d",
+      "priceDelta": 15000
+    }
+  ],
+  "nissan-leaf": [
+    {
+      "name": "Pearl White",
+      "hex": "#f4f3ee",
+      "priceDelta": 0
+    },
+    {
+      "name": "Ceramic Gray",
+      "hex": "#8d8f92",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Gun Metallic",
+      "hex": "#54595c",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Sukumo Blue",
+      "hex": "#1c3a5e",
+      "priceDelta": 9000
+    },
+    {
+      "name": "Fuji Sunset Red",
+      "hex": "#a83232",
+      "priceDelta": 9000
+    },
+    {
+      "name": "Luminous Teal (2-tone, black roof)",
+      "hex": "#1f6f6a",
+      "priceDelta": 12000
+    }
+  ],
+  "nissan-micra": [
+    {
+      "name": "Pure White",
+      "hex": "#ffffff",
+      "priceDelta": 0
+    },
+    {
+      "name": "Mystery Black",
+      "hex": "#1a1a1a",
+      "priceDelta": 5500
+    },
+    {
+      "name": "Elegant Silver",
+      "hex": "#c8c9cb",
+      "priceDelta": 5500
+    },
+    {
+      "name": "Rebel Red",
+      "hex": "#c62828",
+      "priceDelta": 8000
+    },
+    {
+      "name": "Authentic Blue (2-tone, black roof)",
+      "hex": "#1e4d8b",
+      "priceDelta": 8000
+    },
+    {
+      "name": "Noble Marine (2-tone, black roof)",
+      "hex": "#2f6f6a",
+      "priceDelta": 8000
+    }
+  ],
+  "toyota-bz4x": [
+    {
+      "name": "Attitude Black",
+      "hex": "#1c1c1e",
+      "priceDelta": 0
+    },
+    {
+      "name": "Precious Metal",
+      "hex": "#9a9890",
+      "priceDelta": 4500
+    },
+    {
+      "name": "Dark Blue Metallic",
+      "hex": "#22344f",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Emotional Red",
+      "hex": "#b91c2c",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Platinum White Pearl",
+      "hex": "#f1efe9",
+      "priceDelta": 10990
+    }
+  ],
+  "toyota-urban-cruiser": [
+    {
+      "name": "Lunar White",
+      "hex": "#f0f0ee",
+      "priceDelta": 0
+    },
+    {
+      "name": "Liquid Silver",
+      "hex": "#b8bcbe",
+      "priceDelta": 3500
+    },
+    {
+      "name": "Dusk Black",
+      "hex": "#17181a",
+      "priceDelta": 4500
+    },
+    {
+      "name": "Celestial Blue",
+      "hex": "#1f4e79",
+      "priceDelta": 4500
+    },
+    {
+      "name": "Pine Green",
+      "hex": "#1f3a2e",
+      "priceDelta": 4500
+    }
+  ],
+  "toyota-chr-plus": [
+    {
+      "name": "Attitude Black",
+      "hex": "#1b1b1d",
+      "priceDelta": 0
+    },
+    {
+      "name": "Cement Grey",
+      "hex": "#8c8c86",
+      "priceDelta": 4500
+    },
+    {
+      "name": "Metal Oxide",
+      "hex": "#8a5a3c",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Mineral",
+      "hex": "#4a5a52",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Platinum Pearl White",
+      "hex": "#f2f0ea",
+      "priceDelta": 10990
+    }
+  ],
+  "porsche-taycan": [
+    {
+      "name": "Carrara White",
+      "hex": "#f2f2ef",
+      "priceDelta": 0
+    },
+    {
+      "name": "Jet Black Metallic",
+      "hex": "#141416",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Frozen Blue Metallic",
+      "hex": "#4a5f68",
+      "priceDelta": 9500
+    },
+    {
+      "name": "Cherry Metallic",
+      "hex": "#7a1f2a",
+      "priceDelta": 9500
+    }
+  ],
+  "porsche-macan-electric": [
+    {
+      "name": "Carrara White",
+      "hex": "#f2f2ef",
+      "priceDelta": 0
+    },
+    {
+      "name": "Jet Black Metallic",
+      "hex": "#141416",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Dolomite Silver Metallic",
+      "hex": "#9a9a92",
+      "priceDelta": 9500
+    },
+    {
+      "name": "Papaya Metallic",
+      "hex": "#d9633b",
+      "priceDelta": 13500
+    }
+  ],
+  "suzuki-e-vitara": [
+    {
+      "name": "Arctic White",
+      "hex": "#F1EEE7",
+      "priceDelta": 0
+    },
+    {
+      "name": "Celestial Blue Metallic",
+      "hex": "#1F3A54",
+      "priceDelta": 5500
+    },
+    {
+      "name": "Grandeur Grey Metallic",
+      "hex": "#6E6F71",
+      "priceDelta": 5500
+    },
+    {
+      "name": "Land Breeze Green Metallic",
+      "hex": "#6B7860",
+      "priceDelta": 5500
+    },
+    {
+      "name": "Splendid Silver Metallic",
+      "hex": "#C8CACC",
+      "priceDelta": 5500
+    },
+    {
+      "name": "Bluish Black Pearl",
+      "hex": "#15181D",
+      "priceDelta": 5500
+    },
+    {
+      "name": "Opulent Red (Black Roof Dual-Tone)",
+      "hex": "#A42A3B",
+      "priceDelta": 8000
+    }
+  ],
+  "vw-id4": [
+    {
+      "name": "Blue Dusk Metallic",
+      "hex": "#2f3e52",
+      "priceDelta": 0
+    },
+    {
+      "name": "Costa Azul Blue Metallic",
+      "hex": "#1c5c86",
+      "priceDelta": 0
+    },
+    {
+      "name": "Glacier White Metallic",
+      "hex": "#f1f2ee",
+      "priceDelta": 0
+    },
+    {
+      "name": "Grenadilla Black Metallic",
+      "hex": "#1a1b1d",
+      "priceDelta": 0
+    },
+    {
+      "name": "Moonstone Grey",
+      "hex": "#8b8d8f",
+      "priceDelta": 0
+    },
+    {
+      "name": "Scale Silver Metallic",
+      "hex": "#c8cacb",
+      "priceDelta": 0
+    },
+    {
+      "name": "Kings Red Metallic",
+      "hex": "#7c2029",
+      "priceDelta": 1495
+    }
+  ],
+  "vw-id3": [
+    {
+      "name": "Candy White",
+      "hex": "#f2f1ec",
+      "priceDelta": 0
+    },
+    {
+      "name": "Manganese Grey Metallic",
+      "hex": "#6d6f70",
+      "priceDelta": 6995
+    },
+    {
+      "name": "Moonstone Grey Metallic",
+      "hex": "#8b8d8f",
+      "priceDelta": 6995
+    },
+    {
+      "name": "Scale Silver Metallic",
+      "hex": "#c8cacb",
+      "priceDelta": 6995
+    },
+    {
+      "name": "Kings Red Metallic",
+      "hex": "#7c2029",
+      "priceDelta": 6995
+    }
+  ],
+  "vw-id5": [
+    {
+      "name": "Blue Dusk Metallic",
+      "hex": "#2f3e52",
+      "priceDelta": 0
+    },
+    {
+      "name": "Glacier White Metallic",
+      "hex": "#f1f2ee",
+      "priceDelta": 0
+    },
+    {
+      "name": "Grenadilla Black Metallic",
+      "hex": "#1a1b1d",
+      "priceDelta": 0
+    },
+    {
+      "name": "Moonstone Grey",
+      "hex": "#8b8d8f",
+      "priceDelta": 0
+    },
+    {
+      "name": "Kings Red Metallic",
+      "hex": "#7c2029",
+      "priceDelta": 1495
+    }
+  ],
+  "vw-id7": [
+    {
+      "name": "Pure White",
+      "hex": "#f5f5f2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Grenadilla Black Metallic",
+      "hex": "#1a1b1d",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Moonstone Grey Metallic",
+      "hex": "#8b8d8f",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Kings Red Metallic",
+      "hex": "#7c2029",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Oryx White Mother-of-Pearl Effect",
+      "hex": "#f7f4ee",
+      "priceDelta": 9900
+    }
+  ],
+  "vw-id7-tourer": [
+    {
+      "name": "Pure White",
+      "hex": "#f5f5f2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Grenadilla Black Metallic",
+      "hex": "#1a1b1d",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Moonstone Grey Metallic",
+      "hex": "#8b8d8f",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Kings Red Metallic",
+      "hex": "#7c2029",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Oryx White Mother-of-Pearl Effect",
+      "hex": "#f7f4ee",
+      "priceDelta": 9900
+    }
+  ],
+  "vw-id-buzz": [
+    {
+      "name": "Candy White",
+      "hex": "#f2f1ec",
+      "priceDelta": 0
+    },
+    {
+      "name": "Cherry Red Metallic",
+      "hex": "#8c1f2b",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Energetic Orange / Candy White (two-tone)",
+      "hex": "#e2571c",
+      "priceDelta": 15900
+    },
+    {
+      "name": "Bay Leaf Green Metallic",
+      "hex": "#4a5d3a",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Deep Black Pearl Effect",
+      "hex": "#17181a",
+      "priceDelta": 9900
+    }
+  ],
+  "vw-id-cross": [
+    {
+      "name": "Pure White",
+      "hex": "#f5f5f2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Deep Black",
+      "hex": "#1a1b1d",
+      "priceDelta": 4500
+    },
+    {
+      "name": "Kings Red Metallic",
+      "hex": "#7c2029",
+      "priceDelta": 4500
+    },
+    {
+      "name": "Ravenna Blue Metallic",
+      "hex": "#274472",
+      "priceDelta": 4500
+    },
+    {
+      "name": "Moonstone Grey",
+      "hex": "#8b8d8f",
+      "priceDelta": 4500
+    }
+  ],
+  "vw-id-polo": [
+    {
+      "name": "Pure White",
+      "hex": "#f5f5f2",
+      "priceDelta": 0
+    },
+    {
+      "name": "Deep Black",
+      "hex": "#1a1b1d",
+      "priceDelta": 4500
+    },
+    {
+      "name": "Kings Red Metallic",
+      "hex": "#7c2029",
+      "priceDelta": 4500
+    },
+    {
+      "name": "Ravenna Blue Metallic",
+      "hex": "#274472",
+      "priceDelta": 4500
+    },
+    {
+      "name": "Moonstone Grey",
+      "hex": "#8b8d8f",
+      "priceDelta": 4500
+    }
+  ],
+  "tesla-model3": [
+    {
+      "name": "Stealth Grey",
+      "hex": "#4f5153",
+      "priceDelta": 0
+    },
+    {
+      "name": "Pearl White Multi-Coat",
+      "hex": "#f2f2ee",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Solid Black",
+      "hex": "#171819",
+      "priceDelta": 4200
+    },
+    {
+      "name": "Deep Blue Metallic",
+      "hex": "#1f2f4a",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Quicksilver",
+      "hex": "#c9c9c7",
+      "priceDelta": 9900
+    },
+    {
+      "name": "Ultra Red",
+      "hex": "#7f1f24",
+      "priceDelta": 12900
+    }
+  ],
+  "tesla-modely": [
+    {
+      "name": "Stealth Grey",
+      "hex": "#4f5153",
+      "priceDelta": 0
+    },
+    {
+      "name": "Pearl White Multi-Coat",
+      "hex": "#f2f2ee",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Solid Black",
+      "hex": "#171819",
+      "priceDelta": 4200
+    },
+    {
+      "name": "Deep Blue Metallic",
+      "hex": "#1f2f4a",
+      "priceDelta": 6900
+    },
+    {
+      "name": "Quicksilver",
+      "hex": "#c9c9c7",
+      "priceDelta": 9900
+    },
+    {
+      "name": "Ultra Red",
+      "hex": "#7f1f24",
+      "priceDelta": 12900
+    }
+  ],
+  "volvo-ex30": [
+    {
+      "name": "Ice White",
+      "hex": "#f1f2ee",
+      "priceDelta": 0
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#17181a",
+      "priceDelta": 5500
+    },
+    {
+      "name": "Cloud Blue",
+      "hex": "#5c7385",
+      "priceDelta": 5500
+    },
+    {
+      "name": "Crystal White Pearl",
+      "hex": "#eceae6",
+      "priceDelta": 8000
+    },
+    {
+      "name": "Moss Yellow",
+      "hex": "#a89968",
+      "priceDelta": 6500
+    }
+  ],
+  "volvo-ex40": [
+    {
+      "name": "Ice White",
+      "hex": "#f1f2ee",
+      "priceDelta": 0
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#17181a",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Cloud Blue",
+      "hex": "#5c7385",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Sage Green",
+      "hex": "#8a9a7b",
+      "priceDelta": 7000
+    }
+  ],
+  "volvo-ec40": [
+    {
+      "name": "Ice White",
+      "hex": "#f1f2ee",
+      "priceDelta": 0
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#17181a",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Cloud Blue",
+      "hex": "#5c7385",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Fjord Blue",
+      "hex": "#3b5a6e",
+      "priceDelta": 7000
+    }
+  ],
+  "volvo-ex90": [
+    {
+      "name": "Ice White",
+      "hex": "#f1f2ee",
+      "priceDelta": 0
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#17181a",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Cloud Blue",
+      "hex": "#5c7385",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Crystal White Pearl",
+      "hex": "#eceae6",
+      "priceDelta": 9000
+    }
+  ],
+  "volvo-es90": [
+    {
+      "name": "Ice White",
+      "hex": "#f1f2ee",
+      "priceDelta": 0
+    },
+    {
+      "name": "Onyx Black",
+      "hex": "#17181a",
+      "priceDelta": 6000
+    },
+    {
+      "name": "Vapour Grey",
+      "hex": "#9a9a94",
+      "priceDelta": 7000
+    },
+    {
+      "name": "Dawn",
+      "hex": "#c9a37a",
+      "priceDelta": 9000
+    }
+  ],
+  "audi-q4": [
+    {
+      "name": "Kiselgr\u00e5",
+      "hex": "#9b9a94",
+      "priceDelta": 0
+    },
+    {
+      "name": "Gletsjerhvid Metallak",
+      "hex": "#eef0ec",
+      "priceDelta": 7500
+    },
+    {
+      "name": "Mythossort Metallak",
+      "hex": "#1a1a1a",
+      "priceDelta": 7500
+    },
+    {
+      "name": "Plasmabl\u00e5 Metallak",
+      "hex": "#2f5c86",
+      "priceDelta": 7500
+    },
+    {
+      "name": "Salviegr\u00f8n Metallak",
+      "hex": "#7c8a6e",
+      "priceDelta": 7500
+    },
+    {
+      "name": "Tamboragr\u00e5 Metallak",
+      "hex": "#55585c",
+      "priceDelta": 7500
+    }
+  ],
+  "audi-q6": [
+    {
+      "name": "Daytonagr\u00e5 Perleeffekt",
+      "hex": "#4b4b4d",
+      "priceDelta": 0
+    },
+    {
+      "name": "Gletsjerhvid Metallak",
+      "hex": "#eef0ec",
+      "priceDelta": 0
+    },
+    {
+      "name": "Magnetgr\u00e5",
+      "hex": "#6e7072",
+      "priceDelta": 0
+    },
+    {
+      "name": "Manhattangr\u00e5 Metallak",
+      "hex": "#55585c",
+      "priceDelta": 0
+    },
+    {
+      "name": "Mythossort Metallak",
+      "hex": "#1a1a1a",
+      "priceDelta": 0
+    },
+    {
+      "name": "Plasmabl\u00e5 Metallak",
+      "hex": "#2f5c86",
+      "priceDelta": 0
+    },
+    {
+      "name": "Ascaribl\u00e5 Metallak",
+      "hex": "#1f3a5f",
+      "priceDelta": 5818
+    },
+    {
+      "name": "Soneirar\u00f8d Metallak",
+      "hex": "#7a1f2b",
+      "priceDelta": 5818
+    }
+  ],
+  "audi-a6": [
+    {
+      "name": "Daytonagr\u00e5 Perleeffekt",
+      "hex": "#4b4b4d",
+      "priceDelta": 0
+    },
+    {
+      "name": "Gletsjerhvid Metallak",
+      "hex": "#eef0ec",
+      "priceDelta": 0
+    },
+    {
+      "name": "Magnetgr\u00e5",
+      "hex": "#6e7072",
+      "priceDelta": 0
+    },
+    {
+      "name": "Malpelobl\u00e5 Metallak",
+      "hex": "#1c3a52",
+      "priceDelta": 0
+    },
+    {
+      "name": "Mythossort Metallak",
+      "hex": "#1a1a1a",
+      "priceDelta": 0
+    },
+    {
+      "name": "Plasmabl\u00e5 Metallak",
+      "hex": "#2f5c86",
+      "priceDelta": 0
+    },
+    {
+      "name": "Siambeige Metallak",
+      "hex": "#a4906f",
+      "priceDelta": 0
+    }
+  ],
+  "audi-etron-gt": [
+    {
+      "name": "Arkonahvid",
+      "hex": "#f2f1ec",
+      "priceDelta": 0
+    },
+    {
+      "name": "Daytonagr\u00e5 Perleeffekt",
+      "hex": "#4b4b4d",
+      "priceDelta": 12504
+    },
+    {
+      "name": "Florets\u00f8lv Metallak",
+      "hex": "#c8c9c7",
+      "priceDelta": 12504
+    },
+    {
+      "name": "Kemoragr\u00e5 Metallak",
+      "hex": "#4a4d4f",
+      "priceDelta": 12504
+    },
+    {
+      "name": "Mythossort Metallak",
+      "hex": "#1a1a1a",
+      "priceDelta": 12504
+    },
+    {
+      "name": "Progressivr\u00f8d Metallak",
+      "hex": "#7c1f2a",
+      "priceDelta": 12504
+    },
+    {
+      "name": "Ascaribl\u00e5 Metallak",
+      "hex": "#1f3a5f",
+      "priceDelta": 21430
     }
   ]
 }
