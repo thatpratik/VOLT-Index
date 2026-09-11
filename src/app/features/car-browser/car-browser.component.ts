@@ -8,6 +8,7 @@ import { carTotalPrice } from '../../core/pricing';
 import { CarService } from '../../core/services/car.service';
 import { ComparisonService } from '../../core/services/comparison.service';
 import { DetailService } from '../../core/services/detail.service';
+import { SearchService } from '../../core/services/search.service';
 import { CarImageComponent } from '../../shared/car-image/car-image.component';
 import { MeterComponent } from '../../shared/meter/meter.component';
 import { RangeSliderComponent } from '../../shared/range-slider/range-slider.component';
@@ -39,6 +40,7 @@ export class CarBrowserComponent {
   private readonly carService = inject(CarService);
   protected readonly comparisonService = inject(ComparisonService);
   protected readonly detailService = inject(DetailService);
+  protected readonly searchService = inject(SearchService);
 
   protected readonly cars = signal<Car[]>([]);
   protected readonly carImages = signal<Record<string, string>>({});
@@ -69,11 +71,17 @@ export class CarBrowserComponent {
   private readonly strictlyFiltered = computed(() => {
     const countries = this.selectedCountries();
     const features = this.selectedFeatures();
+    const query = this.searchService.query().trim().toLowerCase();
 
     return this.cars().filter((car) => {
       const matchesCountry = countries.size === 0 || countries.has(car.country);
       const matchesFeatures = [...features].every((feature) => car.features.includes(feature));
-      return matchesCountry && matchesFeatures;
+      const matchesQuery =
+        query.length === 0 ||
+        car.brand.toLowerCase().includes(query) ||
+        car.model.toLowerCase().includes(query) ||
+        `${car.brand} ${car.model}`.toLowerCase().includes(query);
+      return matchesCountry && matchesFeatures && matchesQuery;
     });
   });
 
@@ -185,5 +193,6 @@ export class CarBrowserComponent {
     this.desiredRangeMax.set(bounds.max);
     this.selectedFeatures.set(new Set());
     this.selectedCountries.set(new Set());
+    this.searchService.clear();
   }
 }

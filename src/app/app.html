@@ -1,17 +1,53 @@
 <div class="min-h-dvh flex flex-col">
   <header class="sticky top-0 z-30 border-b border-[var(--color-border)] bg-[var(--color-surface)]">
     <div class="mx-auto max-w-6xl px-5 sm:px-8 py-4 flex items-center gap-2.5">
-      <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[var(--color-ink)] text-[var(--color-accent)]" aria-hidden="true">
+      <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[var(--color-ink)] text-[var(--color-accent)]" aria-hidden="true">
         <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor">
           <path d="M9.2.6c.3.1.5.4.4.8L8.1 7h4.4c.3 0 .6.2.7.5.1.3 0 .6-.2.8l-7 7.1c-.3.3-.7.3-1 .1-.3-.2-.4-.5-.3-.9L6.2 9H1.9c-.3 0-.6-.2-.7-.5-.1-.3 0-.6.2-.8L8.4.6c.2-.2.5-.2.8 0Z" />
         </svg>
       </span>
-      <span class="font-display font-extrabold text-lg tracking-tight">
-        Volt Index
-      </span>
-      <span class="hidden sm:inline text-sm text-[var(--color-ink-muted)] ml-1 pl-2.5 border-l border-[var(--color-border)]">
-        Electric cars, compared honestly
-      </span>
+
+      <div class="min-w-0 flex-1 flex items-center">
+        @if (!searchOpen()) {
+          <span class="font-display font-extrabold text-lg tracking-tight">
+            Volt Index
+          </span>
+          <span class="hidden sm:inline text-sm text-[var(--color-ink-muted)] ml-1 pl-2.5 border-l border-[var(--color-border)]">
+            Electric cars, compared honestly
+          </span>
+        } @else {
+          <label class="min-w-0 flex-1 flex items-baseline gap-2 border-b-2 border-[var(--color-border)] focus-within:border-[var(--color-accent)] transition-colors pb-1">
+            <span class="sr-only">Search cars by brand or model</span>
+            <input
+              type="search"
+              autofocus
+              placeholder="Search by brand or model…"
+              class="header-search-input min-w-0 flex-1 bg-transparent font-display text-lg font-semibold text-[var(--color-ink)] placeholder:text-[var(--color-ink-faint)] placeholder:font-normal placeholder:tracking-normal focus:outline-none"
+              [ngModel]="searchService.query()"
+              (ngModelChange)="searchService.setQuery($event)"
+              (keydown.escape)="closeSearch()"
+            />
+          </label>
+        }
+      </div>
+
+      <button
+        type="button"
+        class="shrink-0 flex h-9 w-9 items-center justify-center rounded-full border border-[var(--color-border)] text-[var(--color-ink-muted)] hover:border-[var(--color-ink-faint)] hover:text-[var(--color-ink)] transition-colors cursor-pointer"
+        [attr.aria-label]="searchOpen() ? 'Close search' : 'Search cars'"
+        (click)="toggleSearch()"
+      >
+        @if (!searchOpen()) {
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <circle cx="6.75" cy="6.75" r="4.75" />
+            <path d="M10.25 10.25 14 14" />
+          </svg>
+        } @else {
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <path d="M3 3 13 13M13 3 3 13" />
+          </svg>
+        }
+      </button>
     </div>
   </header>
 
