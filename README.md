@@ -1,4 +1,32 @@
-# VOLT Index - PRD
+# VOLT Index
+
+Helps first-time EV buyers in Denmark compare cars by price, range and
+long-term risk (recalls, battery degradation, resale value) in one place.
+
+- **Browse** cars within a budget and range, with a tolerance window instead
+  of a hard cut-off.
+- **Compare** cars side by side, and add or remove features to see the price
+  difference across brands.
+- **Check risk** indicators and warranty terms before buying.
+
+Built with Angular 22 and Tailwind CSS 4. The app reads curated data from
+static JSON files in `public/data/`; nothing is scraped at runtime.
+
+## Run it
+
+```bash
+npm install
+npm start
+```
+
+Then open http://localhost:4200.
+
+The product requirements this was built from are below and in
+[PRD.md](PRD.md).
+
+---
+
+## Product requirements (PRD)
 
 ## Problem Statement
 
